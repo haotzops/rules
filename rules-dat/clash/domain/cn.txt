@@ -607,8 +607,8 @@ xz.pphimalayanrt.com
 +.baidu
 +.anquan
 +.alipay
-+.juguifu.com
-+.carutoo.com
++.juicefs.com
++.lhasa.icu
 +.0033.com
 +.00333118.com
 +.0037wan.com
@@ -958,9 +958,7 @@ xz.pphimalayanrt.com
 +.03bcyh2069.xin
 +.03cl.xin
 +.03cz8604316.xin
-+.03d882c8810271.beer
 +.03dq.com
-+.03f99b91610271.beer
 +.03fcw.com
 +.03k.org
 +.03supin.com
@@ -1423,7 +1421,6 @@ xz.pphimalayanrt.com
 +.0941.org
 +.09451.com
 +.094j35.com
-+.095.xin
 +.095196555.com
 +.09527.xin
 +.0952xh.com
@@ -1457,7 +1454,6 @@ xz.pphimalayanrt.com
 +.0b4xq91061.xin
 +.0b6e0659811021.beer
 +.0b8ky116130.xin
-+.0bb875c361022.beer
 +.0bbd0e535194e7f7.com
 +.0bdfe52341114.beer
 +.0bef0493410272.beer
@@ -1490,7 +1486,6 @@ xz.pphimalayanrt.com
 +.0duw.com
 +.0dxkge0412.xin
 +.0e0c2e9e94622290.com
-+.0e38e883511032.beer
 +.0e7o6216306.xin
 +.0easy.com
 +.0ee18d4c192243b3.com
@@ -2401,7 +2396,6 @@ xz.pphimalayanrt.com
 +.16885.com
 +.16886000.com
 +.16888.com
-+.1688988.com
 +.1688du.com
 +.1688e.com
 +.1688eric.com
@@ -3271,6 +3265,7 @@ xz.pphimalayanrt.com
 +.21kk.cc
 +.21ks.net
 +.21kunpeng.com
++.21kyj.com
 +.21ld.com
 +.21maoyi.com
 +.21mcu.com
@@ -3367,6 +3362,7 @@ xz.pphimalayanrt.com
 +.22n.com
 +.22net.com
 +.22plc.com
++.22ppt.com
 +.22pq.com
 +.22tianbo.com
 +.22tj.com
@@ -3569,7 +3565,6 @@ xz.pphimalayanrt.com
 +.26923.com
 +.26a9118418e77c84.com
 +.26c23b9f311042.beer
-+.26ce3e05310251.beer
 +.26d124fdb11032.beer
 +.26duc.com
 +.26e02ca8210272.beer
@@ -3616,7 +3611,6 @@ xz.pphimalayanrt.com
 +.288idc.com
 +.289.com
 +.2898.com
-+.28d4cc3671024.beer
 +.28e4cd79f1023.beer
 +.28gl.com
 +.28ka.com
@@ -3684,7 +3678,6 @@ xz.pphimalayanrt.com
 +.2dph.com
 +.2du.net
 +.2dyou.com
-+.2e30175771022.beer
 +.2e30a72a21023.beer
 +.2ea31935add3d6b0.com
 +.2eb4189e6451af49.com
@@ -3697,7 +3690,6 @@ xz.pphimalayanrt.com
 +.2f.com
 +.2f24ad2dc10261.beer
 +.2fa.vip
-+.2facb31bb10272.beer
 +.2fda37d4c10292.beer
 +.2gdt.com
 +.2gei.com
@@ -4074,7 +4066,6 @@ xz.pphimalayanrt.com
 +.346888.com
 +.346g4247o9.world
 +.346tudx.com
-+.34f04e8d410291.beer
 +.34lou.com
 +.34wl.com
 +.34xian.com
@@ -4980,7 +4971,6 @@ xz.pphimalayanrt.com
 +.437zhifu.com
 +.43803a8c410261.beer
 +.4393ce88a10272.beer
-+.4395e6c8b10291.beer
 +.4399.com
 +.4399.net
 +.43999yx.com
@@ -5093,7 +5083,6 @@ xz.pphimalayanrt.com
 +.47964154c11021.beer
 +.479d8573510301.beer
 +.47daili.com
-+.47e17a13ee18fa43.com
 +.47gs.com
 +.47rq.com
 +.47zu.com
@@ -5119,7 +5108,6 @@ xz.pphimalayanrt.com
 +.4901.com
 +.490186.com
 +.491.com
-+.492f2622e64c138e.com
 +.4930.com
 +.4933.com
 +.49358.com
@@ -5176,7 +5164,6 @@ xz.pphimalayanrt.com
 +.4ef06207210281.beer
 +.4ef870db01022.beer
 +.4everdns.com
-+.4f0b987b410311.beer
 +.4f61.com
 +.4f89.com
 +.4fang.net
@@ -5500,7 +5487,6 @@ xz.pphimalayanrt.com
 +.51ean.com
 +.51ean.xin
 +.51easymaster.com
-+.51eb0685c11021.beer
 +.51ebo.com
 +.51ebooks.com
 +.51eduline.com
@@ -7338,7 +7324,6 @@ xz.pphimalayanrt.com
 +.68u.co
 +.68websoft.com
 +.68zhan.net
-+.69090.com
 +.6912s.com
 +.6917.com
 +.692657.com
@@ -7596,7 +7581,6 @@ xz.pphimalayanrt.com
 +.72287o.xyz
 +.7230.com
 +.7239ll.net
-+.723e7a5a510261.beer
 +.7245f7d6211012.beer
 +.724pride.com
 +.724pridecryogenics.com
@@ -7771,7 +7755,7 @@ xz.pphimalayanrt.com
 +.777dd.life
 +.777e.store
 +.777haoka.com
-+.777lala.com
++.julanling.com
 +.777moban.com
 +.777ppt.com
 +.777sy.com
@@ -7912,7 +7896,6 @@ xz.pphimalayanrt.com
 +.7down.net
 +.7e.hk
 +.7e051eec511021.beer
-+.7e9dba1891021.beer
 +.7east.com
 +.7ed.net
 +.7edown.com
@@ -9480,7 +9463,6 @@ xz.pphimalayanrt.com
 +.9duw.com
 +.9dwork.com
 +.9e.gs
-+.9eacc080d10291.beer
 +.9earth.com
 +.9eip.com
 +.9ele.com
@@ -9605,6 +9587,7 @@ xz.pphimalayanrt.com
 +.9you.com
 +.9you.net
 +.9yread.com
++.9yuanlive.com
 +.9yue.com
 +.9yuntu.com
 +.9yuonline.com
@@ -9625,7 +9608,6 @@ xz.pphimalayanrt.com
 +.a-startech.com
 +.a-sy.com
 +.a-xun.com
-+.a049636971024.beer
 +.a04d48409e40ca3f.com
 +.a0598.com
 +.a0770.com
@@ -9661,6 +9643,7 @@ xz.pphimalayanrt.com
 +.a61cee76f4df41b1.com
 +.a6562752811032.beer
 +.a6api.com
++.a6api.vip
 +.a6h8.com
 +.a700in.ren
 +.a75d755806b1095d.com
@@ -10119,6 +10102,7 @@ xz.pphimalayanrt.com
 +.adpfm513.com
 +.adplusx.com
 +.adpsh.com
++.adqiyu.com
 +.adqtt.net
 +.adquan.com
 +.adrkwai.com
@@ -10209,7 +10193,6 @@ xz.pphimalayanrt.com
 +.adznb.com
 +.adzshd.com
 +.ae-inbr.xin
-+.ae0f9d6cf11021.beer
 +.ae1234.com
 +.ae256.com
 +.ae3a6d6e09359c15.com
@@ -10335,6 +10318,7 @@ xz.pphimalayanrt.com
 +.agoralab.co
 +.agpolis.com
 +.agrantsem.com
++.agriglobaltradeai.com
 +.agriotcloud.com
 +.agrittex.com
 +.agrochemshow.com
@@ -11003,6 +10987,7 @@ xz.pphimalayanrt.com
 +.airtofly.com
 +.airtu.me
 +.airwh.com
++.airxizang.com
 +.aisanrenxing.com
 +.aisaohuo.com
 +.aisbeijing.com
@@ -11369,6 +11354,7 @@ xz.pphimalayanrt.com
 +.alictf.com
 +.alidayu.com
 +.aliddmall.com
++.alidns-2.com
 +.alidns.com
 +.alidns.net
 +.alidnsv122.com
@@ -12980,6 +12966,7 @@ xz.pphimalayanrt.com
 +.atcloudbox.com
 +.atcontainer.com
 +.atcpu.com
++.atengyun.com
 +.aterminal.net
 +.atfeng.com
 +.atgbiotechnology.com
@@ -15269,7 +15256,6 @@ xz.pphimalayanrt.com
 +.bf-jxqc.com
 +.bf-z.com
 +.bf-zhengzhou.com
-+.bf07e33c810281.beer
 +.bf35.com
 +.bf99.com
 +.bfcdnbf.com
@@ -16501,7 +16487,6 @@ xz.pphimalayanrt.com
 +.bjxf315.com
 +.bjxhly.com
 +.bjximei.com
-+.bjxingma.com
 +.bjxingzheng.com
 +.bjxinku.com
 +.bjxjyy666.com
@@ -17448,7 +17433,7 @@ xz.pphimalayanrt.com
 +.bsping.com
 +.bsquant.com
 +.bsrkt.com
-+.juji123.com
++.bsrmyy.com
 +.bsrnykj.com
 +.bsrse.com
 +.bssfy.com
@@ -18377,7 +18362,6 @@ xz.pphimalayanrt.com
 +.caiweiming.com
 +.caiwennews.com
 +.caiwuchina.com
-+.caixadirectaanalisar.com
 +.caixin.com
 +.caixinfoundation.org
 +.caixinmedia.com
@@ -18665,7 +18649,7 @@ xz.pphimalayanrt.com
 +.cartimen.com
 +.cartoonwin.com
 +.cartx.cloud
-+.jujianggcz.com
++.carutoo.com
 +.carxoo.com
 +.caryoud.com
 +.carzd.com
@@ -19638,7 +19622,6 @@ xz.pphimalayanrt.com
 +.ce-air.com
 +.ce04.com
 +.ce2293.com
-+.cea45b9f61023.beer
 +.ceacq.com
 +.ceair.com
 +.ceairdutyfree.com
@@ -20310,6 +20293,7 @@ xz.pphimalayanrt.com
 +.chaoyi996.com
 +.chaoyinjiu.com
 +.chaoyuesd.com
++.chaoyun168.com
 +.chaozhoudaily.com
 +.chaozhouyin.com
 +.chaozuo.com
@@ -20338,6 +20322,7 @@ xz.pphimalayanrt.com
 +.chatairc.com
 +.chatanywhere.tech
 +.chatartpro.com
++.chatdoing.com
 +.chateaustarriver.com
 +.chatglm.site
 +.chatgptboke.com
@@ -20345,6 +20330,7 @@ xz.pphimalayanrt.com
 +.chatmindai.net
 +.chatnos.com
 +.chatopera.com
++.chatppt.com
 +.chatqp.net
 +.chatvgx.com
 +.chatyygpt.com
@@ -20703,6 +20689,7 @@ xz.pphimalayanrt.com
 +.chezvi.com
 +.chfsmartad.com
 +.chgcw.com
++.chggzh.com
 +.chghouse.org
 +.chgi.net
 +.chgie.com
@@ -22223,7 +22210,6 @@ xz.pphimalayanrt.com
 +.chuansong.me
 +.chuansongme.com
 +.chuantec.com
-+.chuantiegroup.com
 +.chuanye.com
 +.chuanyejinxuan.xyz
 +.chuanyifu.com
@@ -23510,6 +23496,7 @@ xz.pphimalayanrt.com
 +.cndi-bj.com
 +.cndi.com
 +.cndids.com
++.cndik.com
 +.cndingli.com
 +.cndingxi.com
 +.cndits.com
@@ -23615,6 +23602,7 @@ xz.pphimalayanrt.com
 +.cngin.com
 +.cngma.com
 +.cngold.org
++.cngoldprice.com
 +.cngoldres.com
 +.cngolf.tv
 +.cngongfu.com
@@ -24294,6 +24282,7 @@ xz.pphimalayanrt.com
 +.codeweixin.com
 +.codewoody.com
 +.codex-watch.com
++.codexplus.vip
 +.codezyw.com
 +.codigoscript.com
 +.coding-io.com
@@ -24377,7 +24366,6 @@ xz.pphimalayanrt.com
 +.collect-med.com
 +.college-ing.com
 +.collt.org
-+.colly-pink.com
 +.colobu.com
 +.colocess.com
 +.color-measure.com
@@ -24604,8 +24592,8 @@ xz.pphimalayanrt.com
 +.coovee.net
 +.coowor.com
 +.cooyun.com
-+.zzwtjx.com
 +.zzwro.com
++.zzwqqx.com
 +.copperalliance.asia
 +.copyedu.com
 +.copyfuture.com
@@ -25487,7 +25475,7 @@ xz.pphimalayanrt.com
 +.crbeverage.com
 +.crbiopharm.com
 +.crbybosh.com
-+.zzwqqx.com
++.zzwonder.com
 +.crc.hk
 +.crc81.com
 +.crcapm.com
@@ -25512,7 +25500,7 @@ xz.pphimalayanrt.com
 +.crealitycloud.com
 +.creatby.com
 +.createcdigital.com
-+.zzwonder.com
++.zzwljc.com
 +.createw.com
 +.createwf.com
 +.creation-bj.com
@@ -25558,7 +25546,7 @@ xz.pphimalayanrt.com
 +.crgkv.com
 +.crgkxl.com
 +.crgy.com
-+.zzwljc.com
++.zzwl.info
 +.cri-grandera.com
 +.criarabic.com
 +.cric.com
@@ -25574,8 +25562,8 @@ xz.pphimalayanrt.com
 +.crinductance.com
 +.crisydney.com
 +.crjfw.com
-+.zzwl.info
 +.zzwgd.com
++.zzwenxue.com
 +.crlf0710.com
 +.crlg.com
 +.crlintex.com
@@ -25999,7 +25987,7 @@ xz.pphimalayanrt.com
 +.cteic.com
 +.ctex.org
 +.ctexcel.com
-+.zzwenxue.com
++.zzwanshou.com
 +.ctexw.com
 +.ctfhub.com
 +.ctfile.com
@@ -26044,7 +26032,7 @@ xz.pphimalayanrt.com
 +.ctkq.com
 +.ctlcdn.com
 +.ctlcdn.net
-+.zzwanshou.com
++.zzwah.com
 +.ctlife.tv
 +.ctma.net
 +.ctmcq.com
@@ -26065,8 +26053,8 @@ xz.pphimalayanrt.com
 +.ctrcw.net
 +.ctrender.com
 +.ctrip-ttd.hk
-+.zzwah.com
 +.zzw-hb.com
++.zzusah.com
 +.ctrip.com
 +.ctrip.my
 +.ctrip.sg
@@ -26226,6 +26214,7 @@ xz.pphimalayanrt.com
 +.cuumo.com
 +.cux.cc
 +.cuz.cx
++.cuzkeplox.com
 +.cuzz.site
 +.cvc898cvc.com
 +.cvchome.com
@@ -26638,6 +26627,7 @@ xz.pphimalayanrt.com
 +.czyuxing.com
 +.czyxba.com
 +.czyzd.com
++.czzdpb.com
 +.czzqp.com
 +.czzsw.com
 +.czztjj.com
@@ -26742,7 +26732,7 @@ xz.pphimalayanrt.com
 +.d9ym.com
 +.da-mai.com
 +.da-quan.net
-+.zzusah.com
++.zztyscl.com
 +.da.biz
 +.da01.com
 +.da88.net
@@ -26824,7 +26814,6 @@ xz.pphimalayanrt.com
 +.daduoduo.com
 +.daduofa.com
 +.dadushixiecheng.com
-+.daeac4faf10292.beer
 +.daerzhu.com
 +.daeshin-china.com
 +.daetool.com
@@ -26905,7 +26894,6 @@ xz.pphimalayanrt.com
 +.daigou.com
 +.daihing.com
 +.daijun.com
-+.daikandq.com
 +.daikuan.com
 +.daili321.com
 +.dailianmama.com
@@ -27038,6 +27026,7 @@ xz.pphimalayanrt.com
 +.damijing.com
 +.damingweb.com
 +.damiw.com
++.damixiao.com
 +.damndigital.com
 +.damo-academy.com
 +.damodel.com
@@ -27259,6 +27248,7 @@ xz.pphimalayanrt.com
 +.darknavy.org
 +.darknight.games
 +.darmao.com
++.darmoshark.cc
 +.darongcheng.com
 +.darryring.com
 +.dartchina.com
@@ -27356,7 +27346,7 @@ xz.pphimalayanrt.com
 +.datesdata.com
 +.datia-inspect.com
 +.datianmen.com
-+.zztyscl.com
++.zztxkj.com
 +.datongjianshe.com
 +.datongtaxi.com
 +.datuc.com
@@ -27588,7 +27578,7 @@ xz.pphimalayanrt.com
 +.dcef3671664fa11b.com
 +.dcement.com
 +.dcexport.work
-+.zztxkj.com
++.zztvzd.com
 +.dcgqt.com
 +.dcgsi.com
 +.dcgstd.com
@@ -27609,8 +27599,8 @@ xz.pphimalayanrt.com
 +.dclygroup.com
 +.dcmagcn.com
 +.dcmk17.com
-+.zztvzd.com
 +.zztv.tv
++.zztuku.com
 +.dcpc.com
 +.dcpfb.com
 +.dcqsq.com
@@ -27678,6 +27668,7 @@ xz.pphimalayanrt.com
 +.ddedush.com
 +.ddfans.com
 +.ddfchina.com
++.ddfl5.com
 +.ddfresh.net
 +.ddfzb.com
 +.ddgjjj.com
@@ -27771,7 +27762,6 @@ xz.pphimalayanrt.com
 +.de1000.com
 +.de123.net
 +.de1919.com
-+.de2edec3011032.beer
 +.de83cc01111.xin
 +.de9745f491023.beer
 +.deaconhousewuxi.com
@@ -28054,8 +28044,8 @@ xz.pphimalayanrt.com
 +.devclub.cc
 +.devedu.net
 +.develenv.com
-+.zztuku.com
 +.zztlj.com
++.zztfly.com
 +.developers.pub
 +.developwechat.com
 +.developweixin.com
@@ -28141,7 +28131,6 @@ xz.pphimalayanrt.com
 +.dfdinsin.com
 +.dfebda0512.vip
 +.dfedu.com
-+.dfeeb7ee91022.beer
 +.dfev.net
 +.dffcw.net
 +.dfgiso.com
@@ -28229,6 +28218,7 @@ xz.pphimalayanrt.com
 +.dggcyy.com
 +.dggdk.com
 +.dgggs.com
++.dgghj.ltd
 +.dgghy.com
 +.dggjqw.com
 +.dggjyy.com
@@ -28562,6 +28552,7 @@ xz.pphimalayanrt.com
 +.dicila-china.com
 +.dicom365.com
 +.dictall.com
++.dida.com
 +.dida110.com
 +.dida365.com
 +.didabds.com
@@ -28668,7 +28659,7 @@ xz.pphimalayanrt.com
 +.dimei88.com
 +.dimeng.vip
 +.dimenspace.com
-+.zztfly.com
++.zztender.com
 +.dimocap.com
 +.dimolabel.com
 +.dimsmary.tech
@@ -28748,7 +28739,7 @@ xz.pphimalayanrt.com
 +.dingsheng.com
 +.dingso.com
 +.dingstock.net
-+.zztender.com
++.zzteacher.com
 +.dingtalk.com
 +.dingtalk.io
 +.dingtalk.net
@@ -28831,7 +28822,7 @@ xz.pphimalayanrt.com
 +.ditiezu.net
 +.ditrit.com
 +.dittocdn.com
-+.zzteacher.com
++.zztaoning.com
 +.dituhui.com
 +.dituw.net
 +.dituwuyou.com
@@ -29003,7 +28994,7 @@ xz.pphimalayanrt.com
 +.dl-kg.com
 +.dl-meitu.com
 +.dl-rc.com
-+.zztaoning.com
++.zzt9.com
 +.dl0728.com
 +.dl23zx.com
 +.dl2link.com
@@ -29080,6 +29071,7 @@ xz.pphimalayanrt.com
 +.dlxk.com
 +.dlxmicro.com
 +.dlxww.com
++.dly-cn.com
 +.dly56.com
 +.dlyy365.com
 +.dlzb.com
@@ -29350,7 +29342,7 @@ xz.pphimalayanrt.com
 +.docodgroup.com
 +.docoi.cc
 +.docpe.com
-+.zzt9.com
++.zzszxyy.com
 +.docschina.org
 +.docsj.com
 +.docsmall.com
@@ -29362,7 +29354,7 @@ xz.pphimalayanrt.com
 +.doctorscrap.com
 +.doctoryou.ai
 +.docuarea.org
-+.zzszxyy.com
++.zzszbsw.com
 +.docx88.com
 +.dodjoy.com
 +.dodo8.com
@@ -29628,7 +29620,7 @@ xz.pphimalayanrt.com
 +.dopool.com
 +.doprh.com
 +.doqlrgg.bond
-+.zzszbsw.com
++.zzstep.com
 +.dora-family.com
 +.dorcen.com
 +.doremi.ink
@@ -29805,8 +29797,8 @@ xz.pphimalayanrt.com
 +.downke.com
 +.downkr.com
 +.downkuai.com
-+.zzstep.com
 +.zzsspnode.com
++.zzspider.com
 +.downloads.ltd
 +.downok.com
 +.downos.com
@@ -29949,8 +29941,8 @@ xz.pphimalayanrt.com
 +.dreampiggy.com
 +.dreams-travel.com
 +.dreamshell.cc
-+.zzspider.com
 +.zzsnewell.com
++.zzsmt.com
 +.drearry.com
 +.dreawer.com
 +.drebella.com
@@ -29964,7 +29956,7 @@ xz.pphimalayanrt.com
 +.driverchina.com
 +.driverdevelop.com
 +.drivergenius.com
-+.zzsmt.com
++.zzslyy.com
 +.driverzeng.com
 +.driverzj.com
 +.drivethelife.com
@@ -30057,7 +30049,7 @@ xz.pphimalayanrt.com
 +.dsspinfo.com
 +.dsssp.com
 +.dsstudio.tech
-+.zzslyy.com
++.zzsjzyxh.com
 +.dstcar.com
 +.dstfsbc.com
 +.dstguanwang.com
@@ -31564,6 +31556,7 @@ xz.pphimalayanrt.com
 +.ef360.com
 +.ef360.net
 +.ef369594911012.beer
++.efaka.net
 +.efang.tv
 +.efangwang.com
 +.efapiao.com
@@ -31926,7 +31919,7 @@ xz.pphimalayanrt.com
 +.emcdir.com
 +.emcsosin.com
 +.emdoor.com
-+.zzsjzyxh.com
++.zzsin.com
 +.emed.cc
 +.emeiju.com
 +.emeixian.com
@@ -32054,7 +32047,6 @@ xz.pphimalayanrt.com
 +.enjoyor.net
 +.enjoyyue.com
 +.enjoyz.com
-+.enketu.com
 +.enkichen.com
 +.enkj.com
 +.enkris.com
@@ -32573,9 +32565,9 @@ xz.pphimalayanrt.com
 +.eurochinesedaily.com
 +.eurofinscn.com
 +.europapa.com
-+.zzsin.com
-+.europewatch.com
 +.zzsiji.com
++.europewatch.com
++.zzsi.com
 +.eursell.com
 +.eusercenter.com
 +.eusoftbank.com
@@ -32750,7 +32742,7 @@ xz.pphimalayanrt.com
 +.excm.net
 +.exd.design
 +.exdoll.com
-+.zzsi.com
++.zzshe.com
 +.exeedcars.com
 +.exemplifyt.com
 +.exexm.com
@@ -32952,7 +32944,7 @@ xz.pphimalayanrt.com
 +.f-insight.com
 +.f-stack.org
 +.f.biz
-+.zzshe.com
++.zzsgjj.com
 +.f.cx
 +.f008.com
 +.f015dfc4510292.beer
@@ -33005,7 +32997,6 @@ xz.pphimalayanrt.com
 +.f79ca805111881f6.com
 +.f7aa9093710281.beer
 +.f7chinavip.com
-+.f7e84829210281.beer
 +.f7yuncdn.com
 +.f831fb9ce11031.beer
 +.f92ec0629f52f064.com
@@ -33647,6 +33638,7 @@ xz.pphimalayanrt.com
 +.feelcars.com
 +.feelchat.net
 +.feelec.net
++.feelfish.com
 +.feelsoar.com
 +.feemoo.com
 +.feemoo.hk
@@ -33830,6 +33822,7 @@ xz.pphimalayanrt.com
 +.felicitysolar.com
 +.feling.net
 +.felink.com
++.felix-fang.life
 +.felix021.com
 +.felizpg.com
 +.felmvip.com
@@ -34097,6 +34090,7 @@ xz.pphimalayanrt.com
 +.fhd001.com
 +.fheb-four.com
 +.fheb-six.com
++.fhezyk.com
 +.fhfxys.com
 +.fhgame.com
 +.fhgjds.com
@@ -34154,7 +34148,7 @@ xz.pphimalayanrt.com
 +.fiio.com
 +.fiio.net
 +.filcochina.com
-+.zzsgjj.com
++.zzsggzy.com
 +.filediag.com
 +.filez.com
 +.filfox.info
@@ -34636,7 +34630,7 @@ xz.pphimalayanrt.com
 +.fm918.net
 +.fm960.net
 +.fmbimg.com
-+.zzsggzy.com
++.zzsf.com
 +.fmd360.com
 +.fmetro.net
 +.fmi33.com
@@ -34854,6 +34848,7 @@ xz.pphimalayanrt.com
 +.fosstea.com
 +.fosun-uhi.com
 +.fosun.com
++.fosung.com
 +.fosunhealth.com
 +.fosunholiday.com
 +.fosunmetal.com
@@ -34914,7 +34909,7 @@ xz.pphimalayanrt.com
 +.fpdclub.net
 +.fpdisplay.com
 +.fpdvision.com
-+.zzsf.com
++.zzsey.com
 +.fpga-china.com
 +.fpgabbs.com
 +.fpgaw.com
@@ -35006,7 +35001,7 @@ xz.pphimalayanrt.com
 +.freessl.org
 +.freestman.com
 +.freestyle666.com
-+.zzsey.com
++.zzsdyrmyy.com
 +.freetiku.com
 +.freeuid.com
 +.freevm.com
@@ -35394,7 +35389,6 @@ xz.pphimalayanrt.com
 +.fumiaoyinpin.com
 +.fumin.com
 +.fumu.com
-+.fumubang.com
 +.fumuhui.com
 +.fun.tv
 +.fun4go.com
@@ -36285,7 +36279,7 @@ xz.pphimalayanrt.com
 +.gaspim.com
 +.gasshow.com
 +.gastank-china.com
-+.zzsdyrmyy.com
++.zzsdrj.com
 +.gate-dhgames.com
 +.gateface.com
 +.gateweb3.cc
@@ -36740,6 +36734,7 @@ xz.pphimalayanrt.com
 +.gdshunna.net
 +.gdshuojin.com
 +.gdsia.net
++.gdsicsemi.com
 +.gdsjqr.com
 +.gdsjx.com
 +.gdsjxjy.com
@@ -37104,7 +37099,7 @@ xz.pphimalayanrt.com
 +.genvict.com
 +.genway.net
 +.geo-compass.com
-+.zzsdrj.com
++.zzsctz.com
 +.geo2k.com
 +.geoactivity.net
 +.geoai.com
@@ -37785,7 +37780,7 @@ xz.pphimalayanrt.com
 +.glncn.com
 +.glnewstar.com
 +.global-dba.com
-+.zzsctz.com
++.zzs5.info
 +.global-harbor.com
 +.global-idc.net
 +.global-ks-cdn.com
@@ -38214,6 +38209,7 @@ xz.pphimalayanrt.com
 +.gongkaohub.com
 +.gongkaoleida.com
 +.gongkaowo.com
++.gongke.net
 +.gongkong.com
 +.gongkongbpo.com
 +.gongkongedu.com
@@ -38338,7 +38334,6 @@ xz.pphimalayanrt.com
 +.google-hub.com
 +.googlebbs.net
 +.googlenav.com
-+.googleplus.party
 +.googleppy.com
 +.googlevoice.org
 +.googleyixia.com
@@ -38633,6 +38628,7 @@ xz.pphimalayanrt.com
 +.greenits.net
 +.greenlandcn.com
 +.greenlandsc.com
++.greennet-inc.com
 +.greenpine.cc
 +.greenswolf.com
 +.greentomail.com
@@ -38710,7 +38706,7 @@ xz.pphimalayanrt.com
 +.gs090.com
 +.gs12122.com
 +.gs1cn.org
-+.zzs5.info
++.zzs5.com
 +.gs307.com
 +.gs6699.com
 +.gsadds.com
@@ -38787,7 +38783,7 @@ xz.pphimalayanrt.com
 +.gsstic.com
 +.gsstock.com
 +.gsswtz.com
-+.zzs5.com
++.zzrseng.com
 +.gstarcad.com
 +.gstonegames.com
 +.gstzyyy.com
@@ -39512,6 +39508,7 @@ xz.pphimalayanrt.com
 +.guyuenglish.com
 +.guyungame.com
 +.guyuns.asia
++.guzaza.com
 +.guzhang.com
 +.guzhangting.com
 +.guzhenm.com
@@ -39527,7 +39524,7 @@ xz.pphimalayanrt.com
 +.gvt2-cn.com
 +.gw-dv.vip
 +.gw-ec.com
-+.zzrseng.com
++.zzrmyy.com
 +.gw4.cc
 +.gw66.vip
 +.gw7jpuouik.com
@@ -41262,6 +41259,7 @@ xz.pphimalayanrt.com
 +.gyaqyy.com
 +.gyb086.com
 +.gybyscy.com
++.gyccwx.com
 +.gycharm.com
 +.gycode.com
 +.gyddos.com
@@ -41970,7 +41968,7 @@ xz.pphimalayanrt.com
 +.h3806.com
 +.h3807.com
 +.h3c.com
-+.zzrmyy.com
++.zzrcw.net
 +.h3cfuwuqi.com
 +.h3d.cc
 +.h3dns.net
@@ -42617,7 +42615,7 @@ xz.pphimalayanrt.com
 +.hao120.cc
 +.hao123-hao123.com
 +.hao123.com
-+.zzrcw.net
++.zzrc.net
 +.hao123.net
 +.hao123.ph
 +.hao12306.com
@@ -42735,6 +42733,7 @@ xz.pphimalayanrt.com
 +.haohuan.com
 +.haohuanjiao.com
 +.haohuoyuan.com
++.haohuxx.com
 +.haointl.com
 +.haoinvest.com
 +.haoji.me
@@ -43200,6 +43199,7 @@ xz.pphimalayanrt.com
 +.hbgrb.net
 +.hbgroups.com
 +.hbgsetc.com
++.hbgsoft.com
 +.hbgswl.com
 +.hbgwy.org
 +.hbgzh.com
@@ -43732,6 +43732,7 @@ xz.pphimalayanrt.com
 +.heartide.com
 +.heartinsti.com
 +.heartxin.com
++.heartyong.com
 +.heating-sh.com
 +.heatingtrace.com
 +.heavenlywind.cc
@@ -44246,7 +44247,7 @@ xz.pphimalayanrt.com
 +.hexsen.com
 +.hextower.com
 +.hexun.com
-+.zzrc.net
++.zzr.cc
 +.hexuu.com
 +.heyang.cc
 +.heyang365.com
@@ -44600,6 +44601,7 @@ xz.pphimalayanrt.com
 +.hibymusic.com
 +.hic.cloud
 +.hicane.com
++.hicaspian.com
 +.hicdma.com
 +.hiceon.com
 +.hichain.com
@@ -44781,6 +44783,7 @@ xz.pphimalayanrt.com
 +.hiphotonics.com
 +.hipiao.com
 +.hipole.com
++.hippoaixue.com
 +.hippoanimation.com
 +.hippter.com
 +.hipu.com
@@ -45429,7 +45432,7 @@ xz.pphimalayanrt.com
 +.hnpm.cc
 +.hnpolice.com
 +.hnptschool.net
-+.zzr.cc
++.zzqzz.com
 +.hnqczy.com
 +.hnqfseed.com
 +.hnqinshi.com
@@ -45972,7 +45975,7 @@ xz.pphimalayanrt.com
 +.hopenoah.com
 +.hoperun.com
 +.hopes-tech.com
-+.zzqzz.com
++.zzqz2024.com
 +.hopexr.com
 +.hophdrill.com
 +.hophingfood.com
@@ -46337,7 +46340,7 @@ xz.pphimalayanrt.com
 +.hrhgstock.com
 +.hrhuiyi.com
 +.hrhy365.com
-+.zzqz2024.com
++.zzqxs.com
 +.hrjkjt.com
 +.hrloo.com
 +.hrm100.com
@@ -46540,6 +46543,7 @@ xz.pphimalayanrt.com
 +.htfilter.com
 +.htfpartner.com
 +.htfutures.com
++.htfzsdk.com
 +.htg520.com
 +.htgjjl.com
 +.htgkdz.com
@@ -49809,7 +49813,6 @@ xz.pphimalayanrt.com
 +.iikuzhan.com
 +.iikx.com
 +.iinhotel.com
-+.iinorii.com
 +.iiolink.com
 +.iiong.com
 +.iipcloud.com
@@ -50011,7 +50014,7 @@ xz.pphimalayanrt.com
 +.imagepy.org
 +.imagerjt.com
 +.images-cache.com
-+.zzqxs.com
++.zzqudu.com
 +.imagestoryai.com
 +.imageter.com
 +.imagetotxt.com
@@ -50083,7 +50086,7 @@ xz.pphimalayanrt.com
 +.img.ink
 +.img.net
 +.img.run
-+.zzqudu.com
++.zzquan9.com
 +.img.vin
 +.img001.com
 +.img005.com
@@ -50748,6 +50751,7 @@ xz.pphimalayanrt.com
 +.ipguishu.com
 +.iphonediule.com
 +.ipin.com
++.ipinfo.cv
 +.ipingyao.com
 +.ipinyou.com
 +.ipip.net
@@ -51113,8 +51117,8 @@ xz.pphimalayanrt.com
 +.it985.com
 +.it9g.com
 +.itab.link
-+.zzquan9.com
 +.zzqss.com
++.zzqrgs3148.vip
 +.itaconicacid.com
 +.itaic.org
 +.itailai.com
@@ -52474,7 +52478,6 @@ xz.pphimalayanrt.com
 +.jiancepai.com
 +.jiancepaper.com
 +.jiancesys.com
-+.jianchiapp.com
 +.jianchihu.net
 +.jiandaima.com
 +.jiandan.net
@@ -52769,6 +52772,7 @@ xz.pphimalayanrt.com
 +.jiayaw.com
 +.jiayi56.com
 +.jiayin618.com
++.jiayinglive.com
 +.jiayougo.com
 +.jiayoujsq.com
 +.jiayouxueba.com
@@ -54482,6 +54486,7 @@ xz.pphimalayanrt.com
 +.joyinvleah.com
 +.joyj.com
 +.joymeng.com
++.joymeter.com
 +.joyncleon.com
 +.joynext.com
 +.joyochem.com
@@ -54496,6 +54501,7 @@ xz.pphimalayanrt.com
 +.joyson.com
 +.joyssl.com
 +.joystay.net
++.joysuch.com
 +.joysung.com
 +.joysunsh.com
 +.joytest.org
@@ -55371,7 +55377,7 @@ xz.pphimalayanrt.com
 +.jugezi.com
 +.jugongdan.com
 +.juguang.com
-+.0.zone
++.juguifu.com
 +.juhaihui.com
 +.juhaiwan.com
 +.juhaokan.org
@@ -55391,13 +55397,13 @@ xz.pphimalayanrt.com
 +.juhuiwan.net
 +.juhyb.com
 +.jui.org
-+.juicefs.com
++.0.zone
 +.juicycouture-diaperbags.org
 +.juij.fun
 +.juj66.com
-+.bsrmyy.com
-+.002lzj.com
-+.subaonet.com
++.juji123.com
++.jujianggcz.com
++.jujiangktz.com
 +.jujiaobaby.com
 +.jujiaonet.com
 +.jujias.com
@@ -55415,9 +55421,9 @@ xz.pphimalayanrt.com
 +.jukuu.com
 +.julaibao.com
 +.julang88.com
-+.julanggroup.com
-+.julanhp.com
-+.julanling.com
++.mwstore.com
++.002lzj.com
++.777lala.com
 +.julebu.co
 +.julebu.pw
 +.julecn.com
@@ -55461,7 +55467,6 @@ xz.pphimalayanrt.com
 +.juming-xz.com
 +.juming.com
 +.jumingwang.com
-+.jumold.com
 +.jumore.com
 +.jump-center.com
 +.jump-game.com
@@ -56174,6 +56179,7 @@ xz.pphimalayanrt.com
 +.jzxjcf.com
 +.jzxs.com
 +.jzygczx.com
++.jzyhp.com
 +.jzyqyb.com
 +.jzyqzypg.com
 +.jzyx.com
@@ -56573,7 +56579,7 @@ xz.pphimalayanrt.com
 +.kaojionline.com
 +.kaojuan.com
 +.kaola.com
-+.zzqrgs3148.vip
++.zzqklm.com
 +.kaola100.com
 +.kaolacam.net
 +.kaolacdn.com
@@ -56682,6 +56688,7 @@ xz.pphimalayanrt.com
 +.kc-keycool.com
 +.kc0011.net
 +.kc87.com
++.kcallme.com
 +.kcbebank.com
 +.kccidc.com
 +.kccn.net
@@ -57054,7 +57061,6 @@ xz.pphimalayanrt.com
 +.kfhome.com
 +.kfhty.com
 +.kfj.cc
-+.kfjd.com
 +.kfjyd.com
 +.kfjyjt.com
 +.kflhgs.com
@@ -57161,7 +57167,7 @@ xz.pphimalayanrt.com
 +.kingdaychina.com
 +.kingdee-soft.com
 +.kingdee.com
-+.zzqklm.com
++.zzqfte.com
 +.kingdee.org
 +.kingdeestar.com
 +.kingdeeyun.com
@@ -57651,7 +57657,6 @@ xz.pphimalayanrt.com
 +.kopperchem.com
 +.koreabt.com
 +.koreavisa-wh.com
-+.korirl.com
 +.kormee.com
 +.kornsweets.com
 +.koronsoft.com
@@ -57774,7 +57779,7 @@ xz.pphimalayanrt.com
 +.ks5.uno
 +.ks51.com
 +.ks5u.com
-+.zzqfte.com
++.zzqckj.com
 +.ksapisrv.com
 +.ksbao.com
 +.ksbbs.com
@@ -58882,7 +58887,7 @@ xz.pphimalayanrt.com
 +.laodongfa.com
 +.laoduo.net
 +.laoduzhe.com
-+.zzqckj.com
++.zzpzh.com
 +.laofengwei.com
 +.laofengxiang.com
 +.laofu.online
@@ -59049,11 +59054,11 @@ xz.pphimalayanrt.com
 +.layui.com
 +.layuicdn.com
 +.layz.net
-+.zzpzh.com
 +.zzptech.com
-+.lazada.com
 +.zzprotect.com
++.lazada.com
 +.zzomd.com
++.zznyy.com
 +.lazada.sg
 +.lazada.vn
 +.lazcdn.com
@@ -59417,7 +59422,7 @@ xz.pphimalayanrt.com
 +.legend-si.com
 +.legendsec.com
 +.legendsemi.com
-+.zznyy.com
++.zznst.com
 +.legou456.com
 +.legowechat.com
 +.legu.cc
@@ -59561,7 +59566,7 @@ xz.pphimalayanrt.com
 +.lenosoft.com
 +.lenosoft.net
 +.lenovo.com
-+.zznst.com
++.zznah001.com
 +.lenovo.net
 +.lenovocloudos.com
 +.lenovoconnect.com
@@ -59699,7 +59704,7 @@ xz.pphimalayanrt.com
 +.lewenxsw.com
 +.lewifi.com
 +.lewl88.com
-+.zznah001.com
++.zzmyt.com
 +.lexar.com
 +.lexed.org
 +.lexiaigame.com
@@ -59714,7 +59719,7 @@ xz.pphimalayanrt.com
 +.lexin001.com
 +.lexinchina.com
 +.lexoncloud.net
-+.zzmyt.com
++.zzmy.net
 +.lexue-cloud.com
 +.lexue.com
 +.lexueying.com
@@ -59840,7 +59845,7 @@ xz.pphimalayanrt.com
 +.lh168.net
 +.lh17.net
 +.lh75.com
-+.lhasa.icu
++.julanhp.com
 +.lhbbj.com
 +.lhbgchina.com
 +.lhconst.com
@@ -60602,6 +60607,7 @@ xz.pphimalayanrt.com
 +.linzihy.com
 +.lion1ou.tech
 +.lionaka.com
++.liongege.com
 +.lionit.net
 +.lionkingsoft.com
 +.lionmac.com
@@ -61217,7 +61223,7 @@ xz.pphimalayanrt.com
 +.logi.im
 +.logi100.com
 +.logicdsp.com
-+.zzmy.net
++.zzmxbc.com
 +.logiseasy.com
 +.logisteed-sc.com
 +.logistics-ea.com
@@ -61443,6 +61449,7 @@ xz.pphimalayanrt.com
 +.lookvin.com
 +.loome.net
 +.loonapp.com
++.loong1.com
 +.loong3d.com
 +.loongdriving.com
 +.loongnix.com
@@ -61548,6 +61555,7 @@ xz.pphimalayanrt.com
 +.lovgiin.com
 +.lovol.com
 +.lovology.com
++.lowpowersemi.com
 +.loxpo.com
 +.loyalvalleycapital.com
 +.loyar.com
@@ -61853,6 +61861,7 @@ xz.pphimalayanrt.com
 +.luckyair.net
 +.luckychipsmaster.com
 +.luckycoffee.com
++.luckycup.com
 +.luckyop.com
 +.luckyuyin.com
 +.luckyxp.net
@@ -62134,7 +62143,7 @@ xz.pphimalayanrt.com
 +.lvluowang.com
 +.lvlvlvyou.com
 +.lvmae.com
-+.zzmxbc.com
++.zzmlb.com
 +.lvmama.com
 +.lvmenglvye.com
 +.lvmifo.com
@@ -62171,7 +62180,7 @@ xz.pphimalayanrt.com
 +.lvxiaoer.net
 +.lvxing.net
 +.lvxunlaw.com
-+.zzmlb.com
++.zzmingtai.com
 +.lvye.com
 +.lvye.org
 +.lvyestudy.com
@@ -62221,14 +62230,14 @@ xz.pphimalayanrt.com
 +.lwxs.com
 +.lwxstxt.com
 +.lwzls.com
-+.zzmingtai.com
++.zzmetro.com
 +.lx.pub
 +.lx.run
 +.lx138.com
 +.lx167.com
-+.zzmetro.com
 +.zzmama.net
 +.zzlvjuren.com
++.zzluohang.com
 +.lx598.com
 +.lx688.com
 +.lxapk.com
@@ -62276,6 +62285,7 @@ xz.pphimalayanrt.com
 +.lxtuyoo.com
 +.lxtuyoogame.com
 +.lxtuyou.com
++.lxtx777.com
 +.lxway.com
 +.lxway.net
 +.lxwlcn.com
@@ -62761,7 +62771,7 @@ xz.pphimalayanrt.com
 +.mac89.com
 +.macabc.com
 +.macaobusinessnews.com
-+.zzluohang.com
++.zzltsw.com
 +.macapp8.com
 +.macappbox.com
 +.macaucentral.com
@@ -63529,7 +63539,7 @@ xz.pphimalayanrt.com
 +.mblyun.com
 +.mbo-china.com
 +.mbokee.com
-+.zzltsw.com
++.zzlt.net
 +.mbsifu.com
 +.mbti16cc.com
 +.mbtics.com
@@ -63559,7 +63569,7 @@ xz.pphimalayanrt.com
 +.mcbbs.net
 +.mcbeam.pro
 +.mcbjd.net
-+.zzlt.net
++.zzllq.com
 +.mccbim.com
 +.mccchina.com
 +.mcchcdn.com
@@ -63682,6 +63692,7 @@ xz.pphimalayanrt.com
 +.me-city.com
 +.me-game.com
 +.me-tencent.com
++.me.news
 +.me1.ltd
 +.me360.com
 +.me361.com
@@ -63715,7 +63726,7 @@ xz.pphimalayanrt.com
 +.medebound.com
 +.medejob.com
 +.medeming.com
-+.zzllq.com
++.zzlirui.com
 +.mediaainet.com
 +.mediastory.cc
 +.mediatek.com
@@ -64072,7 +64083,7 @@ xz.pphimalayanrt.com
 +.meizhou.net
 +.meizitu.net
 +.meizu.com
-+.zzlirui.com
++.zzliot.com
 +.meizu.net
 +.meizuapi.com
 +.mejorrelojes.com
@@ -64083,7 +64094,7 @@ xz.pphimalayanrt.com
 +.mellowactivy.com
 +.mellowgroups.com
 +.melon-eptc.com
-+.zzliot.com
++.zzlinggong.com
 +.melon.icu
 +.meloong.com
 +.melotgroup.com
@@ -64326,7 +64337,7 @@ xz.pphimalayanrt.com
 +.mgobe-webattle.com
 +.mgogo.com
 +.mgongkong.com
-+.zzlinggong.com
++.zzlgxy.net
 +.mgsdk.com
 +.mgse.info
 +.mgslb.com
@@ -64515,6 +64526,7 @@ xz.pphimalayanrt.com
 +.microcardio.com
 +.microchampion.com
 +.microdiag.com
++.microdiode.com
 +.microdreams.com
 +.microfotos.com
 +.microfountain.com
@@ -64552,7 +64564,7 @@ xz.pphimalayanrt.com
 +.midea-group.com
 +.midea-hotwater.com
 +.midea.com
-+.zzlgxy.net
++.zzksjx.com
 +.mideabiomedical.com
 +.mideadc.com
 +.mideaepay.com
@@ -65676,6 +65688,7 @@ xz.pphimalayanrt.com
 +.moshengliang.com
 +.moshou.com
 +.moshuai.cc
++.moshuiai.com
 +.mosoga.net
 +.mossimo.net
 +.mossle.com
@@ -65694,7 +65707,7 @@ xz.pphimalayanrt.com
 +.motimaster.com
 +.motimo.com
 +.motisky.com
-+.zzksjx.com
++.zzkk.cc
 +.moto17.com
 +.moto8.com
 +.moto8.net
@@ -65754,6 +65767,7 @@ xz.pphimalayanrt.com
 +.mozhan.com
 +.mozhedun.com
 +.mozhenhau.com
++.mozhenzhen.com
 +.mozichina.com
 +.mozigu.net
 +.mozillazg.com
@@ -65776,9 +65790,9 @@ xz.pphimalayanrt.com
 +.mphdx.com
 +.mpiano.com
 +.mpmc-china.com
-+.zzkk.cc
 +.zzkjgy.com
 +.zzkehui.com
++.zzkcjq.com
 +.mpoa.vip
 +.mpopkart.com
 +.mps.live
@@ -65820,7 +65834,6 @@ xz.pphimalayanrt.com
 +.mrjjxw.com
 +.mrlian.club
 +.mrlika.com
-+.mrlxc51byo.com
 +.mrmfsc.ltd
 +.mro365.com
 +.mro9.com
@@ -65857,12 +65870,12 @@ xz.pphimalayanrt.com
 +.msd-facing.com
 +.msddp.com
 +.msdkpass.com
-+.zzkcjq.com
++.zzk001.com
 +.msdnwogaosuni.com
 +.msdnxitong.com
 +.msdpmarathon.com
 +.msdprc.com
-+.zzk001.com
++.zzjyi.com
 +.msfpay.com
 +.msftonlinelab.com
 +.msg.work
@@ -65893,7 +65906,7 @@ xz.pphimalayanrt.com
 +.msolok.com
 +.mspace.cc
 +.mspharm.com
-+.zzjyi.com
++.zzjxbg.com
 +.msstatic.com
 +.mst-jc.com
 +.mstatik.com
@@ -65957,7 +65970,7 @@ xz.pphimalayanrt.com
 +.mtitest.com
 +.mtizt.com
 +.mtjiangsu.com
-+.zzjxbg.com
++.zzjunzhi.com
 +.mtk114.com
 +.mtkdy.com
 +.mtketang.com
@@ -66168,7 +66181,7 @@ xz.pphimalayanrt.com
 +.mwquicio.com
 +.mwrf.net
 +.mwrfabc.com
-+.mwstore.com
++.julanggroup.com
 +.mwtg.vip
 +.mww.so
 +.mwzhtc.com
@@ -66233,7 +66246,7 @@ xz.pphimalayanrt.com
 +.my-ndns.com
 +.my-qcloud.com
 +.my-tcloud.com
-+.zzjunzhi.com
++.zzjsled.com
 +.my0511.com
 +.my0511.net
 +.my0513.com
@@ -66565,7 +66578,7 @@ xz.pphimalayanrt.com
 +.myunke.com
 +.myusmile.online
 +.myvipsalon.com
-+.zzjsled.com
++.zzjob88.com
 +.myvsoncloud.com
 +.mywakao.com
 +.mywaymeta.com
@@ -66830,6 +66843,7 @@ xz.pphimalayanrt.com
 +.nanningxiaoou.com
 +.nanningyouhua.com
 +.nannjlnk.com
++.nano-trix.com
 +.nanobody-biolab.com
 +.nanochrom.com
 +.nanocorechip.com
@@ -67258,7 +67272,7 @@ xz.pphimalayanrt.com
 +.neobiochina.com
 +.neoease.com
 +.neofaith.net
-+.zzjob88.com
++.zzjldsx.com
 +.neohytung.com
 +.neojos.com
 +.neolee.com
@@ -67270,7 +67284,7 @@ xz.pphimalayanrt.com
 +.neosey.com
 +.neoyon.com
 +.nep-logistics.com
-+.zzjldsx.com
++.zzjidi.com
 +.neptcn.com
 +.neptunus.com
 +.neqtahotelshanghai.com
@@ -67651,6 +67665,7 @@ xz.pphimalayanrt.com
 +.nhzs.com
 +.ni8.com
 +.ni93.com
++.nia-teams.com
 +.nianchu.net
 +.nianhuawan.com
 +.niankawang.com
@@ -68170,7 +68185,6 @@ xz.pphimalayanrt.com
 +.njnewgreen.com
 +.njnfwl.com
 +.njnhsx.net
-+.njnhyx.net
 +.njnii.com
 +.njningyi.com
 +.njnkxt.com
@@ -69117,7 +69131,7 @@ xz.pphimalayanrt.com
 +.ntlnrtx.com
 +.ntmlxm.com
 +.ntmyexp.com
-+.zzjidi.com
++.zzjianyun.com
 +.ntp123.com
 +.ntpcb.com
 +.ntpcn.com
@@ -69228,7 +69242,7 @@ xz.pphimalayanrt.com
 +.nvans.com
 +.nvcam.net
 +.nvcong.com
-+.zzjianyun.com
++.zzjdgcxx.com
 +.nvidia-china.com
 +.nvidia.net
 +.nvkan.com
@@ -69474,7 +69488,7 @@ xz.pphimalayanrt.com
 +.oclkj.com
 +.ocpuritech.com
 +.ocsjs.com
-+.zzjdgcxx.com
++.zzimti.com
 +.ocssaas.com
 +.oct-asia.com
 +.oct-cts.com
@@ -69523,9 +69537,9 @@ xz.pphimalayanrt.com
 +.oemnew.com
 +.oempromo.com
 +.oemresource.com
-+.zzimti.com
 +.zzidc.com
 +.zzicpa.com
++.zzhybz.com
 +.oemxitong.com
 +.oend.net
 +.oeob.net
@@ -69550,10 +69564,10 @@ xz.pphimalayanrt.com
 +.officeaid02.com
 +.officebai.com
 +.officebay.net
-+.zzhybz.com
-+.officectrl.com
 +.zzhfkm.com
++.officectrl.com
 +.zzhbgs.com
++.zzhaoz.com
 +.offices163.com
 +.officese.com
 +.officesoftcn.com
@@ -69787,7 +69801,7 @@ xz.pphimalayanrt.com
 +.one-cdn.com
 +.one-netbook.com
 +.one-punch.win
-+.zzhaoz.com
++.zzhaofang.com
 +.one918.com
 +.onealert.com
 +.oneapm.com
@@ -70041,6 +70055,7 @@ xz.pphimalayanrt.com
 +.opfibre.com
 +.opgw-oppc.com
 +.opinstallinit.com
++.opinstallres.com
 +.opjmw1.ren
 +.opkjh.com
 +.oplay.net
@@ -70238,7 +70253,7 @@ xz.pphimalayanrt.com
 +.ospp.com
 +.osr-tech.com
 +.osredm.com
-+.zzhaofang.com
++.zzguifan.com
 +.oss-cn-beijing-aliyuncs.com
 +.oss.link
 +.osslan.com
@@ -70849,7 +70864,7 @@ xz.pphimalayanrt.com
 +.parsein.com
 +.partinchina.com
 +.partner-group.com
-+.zzguifan.com
++.zzguest.com
 +.partnerboost.com
 +.party68.com
 +.pasertech.com
@@ -71432,7 +71447,7 @@ xz.pphimalayanrt.com
 +.piaviation.com
 +.pic-cname.cc
 +.pic-png.com
-+.zzguest.com
++.zzgtjtgs.com
 +.pic16.com
 +.pic21.com
 +.pic315.com
@@ -71519,7 +71534,7 @@ xz.pphimalayanrt.com
 +.ping-jia.net
 +.ping99.com
 +.pingan.com
-+.zzgtjtgs.com
++.zzgkyy.com
 +.pingancdn.com
 +.pinganfang.com
 +.pinganfu.net
@@ -71759,11 +71774,11 @@ xz.pphimalayanrt.com
 +.plateno.com
 +.platenogroup.com
 +.platform-cn.com
-+.zzgkyy.com
++.zzgjj.com
 +.platinum-traveller.com
 +.platinumchina.com
 +.play-analytics.com
-+.zzgjj.com
++.zzgeli.net
 +.play68.com
 +.play700.com
 +.play920.com
@@ -71803,6 +71818,7 @@ xz.pphimalayanrt.com
 +.plob.org
 +.plopco.com
 +.plottersyservicioshdz.com
++.plovercrest.com
 +.plsbd.com
 +.plsdeyy.com
 +.plsfybjy.com
@@ -71884,6 +71900,7 @@ xz.pphimalayanrt.com
 +.pnzpw.com
 +.pnzxyy.com
 +.po.co
++.po1c0tw4b2.com
 +.po7ryumvkx34.com
 +.pobaby.net
 +.pobasoft.com
@@ -71999,7 +72016,7 @@ xz.pphimalayanrt.com
 +.poration-vac-tech.com
 +.porlockz.com
 +.port-m.com
-+.zzgeli.net
++.zzgdapp.com
 +.porthebei.com
 +.portjs.com
 +.portjs.net
@@ -72199,6 +72216,7 @@ xz.pphimalayanrt.com
 +.ppwang.com
 +.ppwenda.com
 +.ppwfa.com
++.ppwfund.com
 +.ppwow.cc
 +.ppwwyyxx.com
 +.ppx520.com
@@ -72696,7 +72714,6 @@ xz.pphimalayanrt.com
 +.pzfc.com
 +.pzfcw.com
 +.pzhccb.com
-+.pzhdahe.com
 +.pzhedu.com
 +.pzhl.net
 +.pzhol.com
@@ -72781,11 +72798,10 @@ xz.pphimalayanrt.com
 +.qc6.com
 +.qc99.com
 +.qca.org
-+.qcaipiao.com
 +.qcbaas.com
 +.qcbone.com
 +.qcc.com
-+.zzgdapp.com
++.zzgcjyzx.com
 +.qccip.com
 +.qcckyc.com
 +.qccost.com
@@ -73089,6 +73105,7 @@ xz.pphimalayanrt.com
 +.qh24.com
 +.qh4321.com
 +.qh6bc.com
++.qh7ptb6mc.com
 +.qhangyun.com
 +.qhass.org
 +.qhball.com
@@ -73720,6 +73737,7 @@ xz.pphimalayanrt.com
 +.qingshuxuetang.com
 +.qingsongchou.com
 +.qingsongjituan.com
++.qingsongzhuan.online
 +.qingsonngxx.com
 +.qingstor.com
 +.qingtaoke.com
@@ -74195,6 +74213,7 @@ xz.pphimalayanrt.com
 +.qnzyy.com
 +.qoder.ai
 +.qoder.com
++.qoder.sh
 +.qolai.com
 +.qooboo.com
 +.qoocc.com
@@ -74373,6 +74392,7 @@ xz.pphimalayanrt.com
 +.qqwmly.com
 +.qqwwr.com
 +.qqwys.net
++.qqx.me
 +.qqxmail.com
 +.qqxs.la
 +.qqxsnew.net
@@ -74528,7 +74548,7 @@ xz.pphimalayanrt.com
 +.qu67.com
 +.qua.com
 +.quaita.com
-+.zzgcjyzx.com
++.zzfxfz.com
 +.qualtekgz.com
 +.quan.mx
 +.quan007.com
@@ -75026,6 +75046,7 @@ xz.pphimalayanrt.com
 +.quxds.com
 +.quxianchang.com
 +.quxiang.work
++.quxianzhan.com
 +.quxianzhuan.com
 +.quxiaxia.com
 +.quxingdong.com
@@ -75348,7 +75369,7 @@ xz.pphimalayanrt.com
 +.qzzyyy.com
 +.r-china.net
 +.r-tms.net
-+.zzfxfz.com
++.zzfriend.com
 +.r.biz
 +.r12345.com
 +.r147emh.com
@@ -75966,6 +75987,7 @@ xz.pphimalayanrt.com
 +.resemi.com
 +.reservehemu.com
 +.resheji.com
++.reshg.com
 +.resistor.today
 +.resnics.com
 +.resona-wujl.com
@@ -76585,7 +76607,7 @@ xz.pphimalayanrt.com
 +.rskjx.com
 +.rsl.cc
 +.rslg-china.com
-+.zzfriend.com
++.zzfreshair.com
 +.rsmods.cc
 +.rsmods.me
 +.rsmods.net
@@ -77234,6 +77256,7 @@ xz.pphimalayanrt.com
 +.sanabuy.com
 +.sanaemio.com
 +.sanan-e.com
++.sanan-semiconductor.com
 +.sananyiliao.com
 +.sanau.com
 +.sanbaiyun.com
@@ -78407,7 +78430,7 @@ xz.pphimalayanrt.com
 +.sdwtd.com
 +.sdwtqx.com
 +.sdwtyy.com
-+.zzfreshair.com
++.zzfly.net
 +.sdxawy.com
 +.sdxgty.com
 +.sdxhce.com
@@ -78556,7 +78579,7 @@ xz.pphimalayanrt.com
 +.secrui.com
 +.secsilo.com
 +.sectigochina.com
-+.zzfly.net
++.zzfh.com
 +.secu100.net
 +.secure-chasle026.ink
 +.secure-chasle029.wiki
@@ -78957,7 +78980,7 @@ xz.pphimalayanrt.com
 +.sgshuyuan.com
 +.sgsic.com
 +.sgsotools.com
-+.zzfh.com
++.zzfeilu.com
 +.sgsugou.com
 +.sgsxybiz.com
 +.sgsyxx.net
@@ -79496,8 +79519,8 @@ xz.pphimalayanrt.com
 +.shasx.com
 +.shatian.org
 +.shautomuseum.com
-+.zzfeilu.com
 +.zzfcw.com
++.zzepa.org
 +.shawnzeng.com
 +.shaxian.biz
 +.shayugg.com
@@ -79994,6 +80017,7 @@ xz.pphimalayanrt.com
 +.shhyhy.com
 +.shhzcj.com
 +.shi-ming.com
++.shiabank.com
 +.shianzhixuan.com
 +.shibaili.com
 +.shibangchina.com
@@ -80191,6 +80215,7 @@ xz.pphimalayanrt.com
 +.shirenzuojia.com
 +.shiritianchengtech.com
 +.shirongzhaoye.com
++.shirui3.com
 +.shisanzhi.com
 +.shiseidochina.com
 +.shishacharcoal.net
@@ -80213,7 +80238,7 @@ xz.pphimalayanrt.com
 +.shitouboy.com
 +.shitoulm.com
 +.shitourom.com
-+.zzepa.org
++.zzect.com
 +.shituyikao.com
 +.shiwaiyun.net
 +.shiwanbaijiu.com
@@ -80408,7 +80433,6 @@ xz.pphimalayanrt.com
 +.shonfer.com
 +.shootmedia.net
 +.shop-isv.com
-+.shop265.com
 +.shop2cn.com
 +.shopbackdrop.com
 +.shopchaoren.com
@@ -80852,7 +80876,6 @@ xz.pphimalayanrt.com
 +.shujubang.com
 +.shujubo.com
 +.shujujishi.com
-+.shujulin.com
 +.shujupie.com
 +.shujutang.com
 +.shujuwa.net
@@ -81598,7 +81621,7 @@ xz.pphimalayanrt.com
 +.sinowbs.com
 +.sinowbs.org
 +.sinowealth.com
-+.zzect.com
++.zzdtec.com
 +.sinowel.com
 +.sinowheelbarrow.com
 +.sinowinfiber.com
@@ -81864,6 +81887,7 @@ xz.pphimalayanrt.com
 +.sjzqcrl.com
 +.sjzrbapp.com
 +.sjzrmyz.com
++.sjzsnncs.com
 +.sjzswtz.com
 +.sjzszz.com
 +.sjztd.com
@@ -82166,6 +82190,7 @@ xz.pphimalayanrt.com
 +.smcec.com
 +.smcic.net
 +.smcsrj.com
++.smcyh.com
 +.smd-automation.com
 +.smd88.com
 +.smdcn.net
@@ -82494,7 +82519,7 @@ xz.pphimalayanrt.com
 +.softscdn.com
 +.softsz.com
 +.softtest.com
-+.zzdtec.com
++.zzdsj.com
 +.softwarechn.com
 +.softwarecn.com
 +.softweek.net
@@ -83293,7 +83318,7 @@ xz.pphimalayanrt.com
 +.st-fg.com
 +.st-jzx.com
 +.st-recovery.com
-+.zzdsj.com
++.zzdnews.com
 +.st001.com
 +.st12121.net
 +.st123.com
@@ -83394,9 +83419,9 @@ xz.pphimalayanrt.com
 +.starxn.com
 +.staryea.com
 +.stat-nba.com
-+.zzdnews.com
 +.zzdl.com
 +.zzdkdz.com
++.zzdjw.com
 +.static163.net
 +.staticaa.com
 +.staticdn.net
@@ -83522,8 +83547,8 @@ xz.pphimalayanrt.com
 +.storcezon.com
 +.store12.com
 +.storeapi.net
-+.zzdjw.com
 +.zzdh.net
++.zzdengji.com
 +.storkapp.me
 +.stormorai.com
 +.story520.com
@@ -83620,7 +83645,7 @@ xz.pphimalayanrt.com
 +.suapp.me
 +.suawin.com
 +.subangjia.com
-+.jujiangktz.com
++.subaonet.com
 +.subaoxw.com
 +.subaru-li.org
 +.subeiflower.com
@@ -83820,6 +83845,7 @@ xz.pphimalayanrt.com
 +.sunbowhospital.com
 +.sunboxsoft.com
 +.sunboyu.com
++.suncd.com
 +.suncereltd.com
 +.suncjm.com
 +.sundan.com
@@ -84094,7 +84120,7 @@ xz.pphimalayanrt.com
 +.supplierlist.com
 +.supplygw.com
 +.supplywater.com
-+.zzdengji.com
++.zzd.pub
 +.supreme-oe.com
 +.supsion.com
 +.supwisdom.com
@@ -84109,8 +84135,8 @@ xz.pphimalayanrt.com
 +.surely.cool
 +.surerp.com
 +.surface-microsoftstore.com
-+.zzd.pub
 +.zzcrcgas.com
++.zzcomm.com
 +.surfacetreatmentgroup.com
 +.surfcg.com
 +.surge.run
@@ -84179,7 +84205,7 @@ xz.pphimalayanrt.com
 +.suyur.com
 +.suyutech.com
 +.suyuzz.com
-+.zzcomm.com
++.zzcmjn.com
 +.suzhongyy.com
 +.suzhou-marathon.com
 +.suzhouballettheatre.com
@@ -85321,6 +85347,7 @@ xz.pphimalayanrt.com
 +.szpowerfly.com
 +.szpra.com
 +.szprl.com
++.szpro360.com
 +.szptxx.com
 +.szputy.com
 +.szqf.org
@@ -86351,6 +86378,7 @@ xz.pphimalayanrt.com
 +.tcoejox.shop
 +.tcomall.com
 +.tcp-crm.com
++.tcp.cm
 +.tcp.hk
 +.tcp.mk
 +.tcp.pub
@@ -86656,9 +86684,9 @@ xz.pphimalayanrt.com
 +.tencent-gf.com
 +.tencent-qejs.com
 +.tencent-stock.com
-+.zzcmjn.com
-+.tencent.com
 +.zzclass.com
++.tencent.com
++.zzcjxy.com
 +.tencent.design
 +.tencent.net
 +.tencentads.com
@@ -86790,6 +86818,7 @@ xz.pphimalayanrt.com
 +.tencentdb.com
 +.tencentddos.com
 +.tencentdevices.com
++.tencentdi.com
 +.tencentdigitalassistant.com
 +.tencentdmp.com
 +.tencentdms.com
@@ -87128,7 +87157,7 @@ xz.pphimalayanrt.com
 +.th-tencentclb.net
 +.th-tencentclb.work
 +.th-water.net
-+.zzcjxy.com
++.zzcjby.com
 +.th21333.com
 +.th99.com
 +.thaicn.com
@@ -87965,6 +87994,7 @@ xz.pphimalayanrt.com
 +.tjqq.cc
 +.tjrenliziyuan.com
 +.tjrenmu.com
++.tjrywlkj.online
 +.tjrzzl.com
 +.tjship.com
 +.tjsjnxh.com
@@ -88010,7 +88040,7 @@ xz.pphimalayanrt.com
 +.tk-life.com
 +.tk-rays.com
 +.tk-xiong.com
-+.zzcjby.com
++.zzcdnx.com
 +.tk163.com
 +.tk233.xyz
 +.tk315.com
@@ -88199,6 +88229,7 @@ xz.pphimalayanrt.com
 +.tmjj.com
 +.tmjob88.com
 +.tmkoo.com
++.tmlyun.com
 +.tmoxrobot.com
 +.tmqd.me
 +.tmqmqj.com
@@ -88240,7 +88271,7 @@ xz.pphimalayanrt.com
 +.tnedu.com
 +.tnettms.com
 +.tngcjx.com
-+.zzcdnx.com
++.zzccp.com
 +.tnodenow.com
 +.tnong.com
 +.tnsou.com
@@ -88310,6 +88341,7 @@ xz.pphimalayanrt.com
 +.tokenglish.com
 +.tokenrhythm.studio
 +.tokensky.net
++.tokentracker.cc
 +.tokimekiclub.org
 +.tol.vip
 +.tol24.com
@@ -88655,7 +88687,7 @@ xz.pphimalayanrt.com
 +.touchjoin.com
 +.touchjoint.com
 +.touchmark.art
-+.zzccp.com
++.zzccom.com
 +.touchsh.com
 +.touchsprite.com
 +.touchsprite.net
@@ -88846,6 +88878,7 @@ xz.pphimalayanrt.com
 +.tracyclass.com
 +.tradaquan.com
 +.tradeblazer.net
++.tradeflow.chat
 +.tradeleo.com
 +.trademanager.com
 +.trademessenger.com
@@ -88901,7 +88934,7 @@ xz.pphimalayanrt.com
 +.tranwit.com
 +.tratao.com
 +.travel-x.cc
-+.zzccom.com
++.zzc9.com
 +.travelgo.com
 +.travelincaucasus.com
 +.traveling-exhibitions.com
@@ -89541,7 +89574,7 @@ xz.pphimalayanrt.com
 +.turingfraud.net
 +.turinggear.com
 +.turingtopia.com
-+.zzc9.com
++.zzbxd.com
 +.turnitinuk.net
 +.turtle-sir.com
 +.turui-robots.com
@@ -89563,6 +89596,8 @@ xz.pphimalayanrt.com
 +.tushumi.cc
 +.tushumi.com
 +.tushuokeji.net
++.tusiart.com
++.tusiassets.com
 +.tusij.com
 +.tusiot.com
 +.tusmedicine.com
@@ -89788,7 +89823,7 @@ xz.pphimalayanrt.com
 +.txwb.com
 +.txweekly.com
 +.txwy.com
-+.zzbxd.com
++.zzbtv.com
 +.txx66.com
 +.txxy.com
 +.txxzc.com
@@ -89835,6 +89870,7 @@ xz.pphimalayanrt.com
 +.tydns.cc
 +.tyduanju.com
 +.tyeat.com
++.tyedo.com
 +.tyeec.net
 +.tyepi.com
 +.tyfo.com
@@ -90087,7 +90123,7 @@ xz.pphimalayanrt.com
 +.uboxs.com
 +.ubs001.com
 +.ubssdic.com
-+.zzbtv.com
++.zzbtool.com
 +.ubtrobot.com
 +.ubuant.com
 +.ubuntukylin.com
@@ -90597,7 +90633,7 @@ xz.pphimalayanrt.com
 +.unpcn.com
 +.unpmcc.com
 +.unsedu.com
-+.zzbtool.com
++.zzbs.org
 +.unshan.com
 +.unsuv.com
 +.unwtonews.com
@@ -90656,7 +90692,7 @@ xz.pphimalayanrt.com
 +.upchinapro.com
 +.upchinaproduct.com
 +.upcv.tech
-+.zzbs.org
++.zzboyou.com
 +.update8.com
 +.updeals.com
 +.updf.com
@@ -90689,7 +90725,7 @@ xz.pphimalayanrt.com
 +.upqzfile.com
 +.upqzfilebk.com
 +.uprimer.net
-+.zzboyou.com
++.zzboiler.com
 +.ups001.com
 +.ups88.net
 +.upsapp.com
@@ -91107,7 +91143,7 @@ xz.pphimalayanrt.com
 +.vankang.com
 +.vanke-hotels.com
 +.vanke.com
-+.zzboiler.com
++.zzbd.org
 +.vankeservice.com
 +.vankeservice.mobi
 +.vankeweekly.com
@@ -91496,6 +91532,7 @@ xz.pphimalayanrt.com
 +.vip120.com
 +.vip1280.net
 +.vip150.com
++.vip166.com
 +.vip3659k.com
 +.vip7337.com
 +.vip7787.com
@@ -91714,7 +91751,7 @@ xz.pphimalayanrt.com
 +.vlion.mobi
 +.vlong.tv
 +.vlongbiz.com
-+.zzbd.org
++.zzbbs.com
 +.vlrzgf.sbs
 +.vlss.com
 +.vlssu.com
@@ -91940,7 +91977,7 @@ xz.pphimalayanrt.com
 +.volcwaf001.com
 +.voldp.com
 +.voleai.com
-+.zzbbs.com
++.zzbaike.com
 +.volit.com
 +.volkswagen-anhui.com
 +.volleyballchina.com
@@ -92062,7 +92099,7 @@ xz.pphimalayanrt.com
 +.vsaol.com
 +.vsbclub.com
 +.vsbuys.com
-+.zzbaike.com
++.zzay.net
 +.vscops.com
 +.vsean.net
 +.vsearch.club
@@ -92120,7 +92157,7 @@ xz.pphimalayanrt.com
 +.vuepush.com
 +.vuevideo.net
 +.vulbox.com
-+.zzay.net
++.zzairport.com
 +.vulrange.com
 +.vultrcn.com
 +.vultrvps.com
@@ -92192,7 +92229,7 @@ xz.pphimalayanrt.com
 +.vynior.com
 +.vyuan8.com
 +.vyymnahi.com
-+.zzairport.com
++.zzad.com
 +.vzan.cc
 +.vzan.com
 +.vzhang.net
@@ -92271,6 +92308,7 @@ xz.pphimalayanrt.com
 +.wagen.cc
 +.waha.cc
 +.wahahakid.org
++.wahbouproduct.com
 +.waheaven.com
 +.wahlap.com
 +.wahlap.net
@@ -93031,6 +93069,7 @@ xz.pphimalayanrt.com
 +.webankwyd.com
 +.webarcx.com
 +.webcamx666.com
++.webclose-whatsapp.com
 +.webdissector.com
 +.webetter-ad.com
 +.webfalse.com
@@ -93064,7 +93103,7 @@ xz.pphimalayanrt.com
 +.webpower.asia
 +.webpowerchina.com
 +.webqxs.com
-+.zzad.com
++.zz9ivb.com
 +.webrtc.win
 +.websbook.com
 +.websec1.com
@@ -93113,8 +93152,8 @@ xz.pphimalayanrt.com
 +.wechatmessenger.us
 +.wechatpay-global.com
 +.wechatpay.com
-+.zz9ivb.com
 +.zz96269.com
++.zz91.com
 +.weclassroom.com
 +.wecloud.io
 +.wecloudx.com
@@ -93160,7 +93199,7 @@ xz.pphimalayanrt.com
 +.wegamedeveloper.com
 +.wegamemail.com
 +.wegameplus.com
-+.zz91.com
++.zz8j.com
 +.wegdj.com
 +.wegene.com
 +.wego-healthcare.com
@@ -93603,6 +93642,7 @@ xz.pphimalayanrt.com
 +.wendougee.com
 +.wendu.com
 +.wenduedu.com
++.wenduoduo.com
 +.wenfangcn.com
 +.wenfangjushe.com
 +.wenfangnet.com
@@ -94091,6 +94131,7 @@ xz.pphimalayanrt.com
 +.whidf.com
 +.whidy.net
 +.whiie-expo.com
++.whinbrook.com
 +.whinfo.net
 +.whir.net
 +.whisperto.net
@@ -94176,7 +94217,7 @@ xz.pphimalayanrt.com
 +.whnfc.com
 +.whnyd.com
 +.who2o.com
-+.zz8j.com
++.zz618.com
 +.whoiscx.com
 +.whoisreminder.net
 +.whoisspy.ai
@@ -94475,7 +94516,7 @@ xz.pphimalayanrt.com
 +.wind.ink
 +.wind.moe
 +.windaka.com
-+.zz618.com
++.zz597.com
 +.windcoder.com
 +.windesign.cc
 +.windeyenergy.com
@@ -95089,7 +95130,7 @@ xz.pphimalayanrt.com
 +.wondersgroup.com
 +.wondershare.cc
 +.wondershare.com
-+.zz597.com
++.zz34.com
 +.wondershare.jp
 +.wondershare.net
 +.wondersmemory.com
@@ -95348,7 +95389,7 @@ xz.pphimalayanrt.com
 +.wrtnode.com
 +.wrtsz.com
 +.wrxdsm.com
-+.zz34.com
++.zz314.com
 +.wsaf.net
 +.wsandos.com
 +.wsbkwai.com
@@ -95866,7 +95907,6 @@ xz.pphimalayanrt.com
 +.wwejds.com
 +.wwenglish.com
 +.wwenglish.org
-+.wwentua.com
 +.wwfchina.org
 +.wwhlian.com
 +.wwjie.com
@@ -95879,9 +95919,8 @@ xz.pphimalayanrt.com
 +.www-666789.com
 +.www-76244.com
 +.www-jabuank-co-jp.net
-+.zz314.com
-+.www.cg
 +.zz2z.com
++.www.cg
 +.zz123456789.xyz
 +.zz.ci
 +.zz-invest.com
@@ -95889,6 +95928,7 @@ xz.pphimalayanrt.com
 +.zyzw.com
 +.zyzl120.com
 +.zyzhan.com
++.zyz119.com
 +.www100789.com
 +.www9912.com
 +.wwwer.net
@@ -98172,6 +98212,7 @@ xz.pphimalayanrt.com
 +.xingyunb.com
 +.xingyunba.com
 +.xingyungroup.com
++.xingyunka.com
 +.xingyunol.com
 +.xingyusoft.net
 +.xingyutc.com
@@ -99240,6 +99281,7 @@ xz.pphimalayanrt.com
 +.0003399xtz1.shop
 +.xn--omrvgz6er31au6f.com
 +.0002.xin
++.xn--p3tw43cwvb.com
 +.xn--p5t28ylet56a.com
 +.xn--pss89e6xl72g.com
 +.xn--ptua509t.com
@@ -99718,6 +99760,7 @@ xz.pphimalayanrt.com
 +.xuebaclass.com
 +.xuebaike.net
 +.xuebangsoft.com
++.xuebasou.com
 +.xuebawang.net
 +.xuecaijie.com
 +.xuecan.net
@@ -99793,6 +99836,7 @@ xz.pphimalayanrt.com
 +.xueshu5.com
 +.xueshuda.com
 +.xueshut.com
++.xueshuweishi.com
 +.xueshuwenhai.com
 +.xuesongshuwood.com
 +.xuesw.com
@@ -100188,6 +100232,7 @@ xz.pphimalayanrt.com
 +.xxxmeng.com
 +.xxxxxx6.com
 +.xxxzzlm.org
++.xxy-nirvana.com
 +.xxy5hi7j.lol
 +.xxycw.com
 +.xxyeyan.com
@@ -101018,6 +101063,7 @@ xz.pphimalayanrt.com
 +.yaypool.com
 +.yayu.net
 +.yayunjiqi.com
++.yazhijian.com
 +.yazhongzhuangshi.com
 +.yazuo.com
 +.yazx.net
@@ -103244,6 +103290,7 @@ xz.pphimalayanrt.com
 +.yoozhe.com
 +.yoozhibo.net
 +.yoozoo.com
++.yoplay.hk
 +.yopoint.cc
 +.yopoint.com
 +.yoptech.com
@@ -103359,7 +103406,7 @@ xz.pphimalayanrt.com
 +.youhuohao.com
 +.youhutong.com
 +.youideal.net
-+.zyz119.com
++.zyyun.xyz
 +.youinsh.com
 +.youj.com
 +.youjiajk.com
@@ -105567,6 +105614,7 @@ xz.pphimalayanrt.com
 +.zanig.com
 +.zanih.com
 +.zankee1955.com
++.zanpc.com
 +.zanpic.com
 +.zanpu.com
 +.zantainet.com
@@ -105694,6 +105742,7 @@ xz.pphimalayanrt.com
 +.zbwbbs.com
 +.zbwdj.com
 +.zbwg.cc
++.zbwhmedia.com
 +.zbwmy.com
 +.zbwpay.com
 +.zbxcck.com
@@ -106215,6 +106264,7 @@ xz.pphimalayanrt.com
 +.zglww.net
 +.zglxw.com
 +.zglyrc.com
++.zglyun.com
 +.zglyz.com
 +.zgmba.com
 +.zgmcxw.com
@@ -106860,7 +106910,6 @@ xz.pphimalayanrt.com
 +.zhhaitai.com
 +.zhheo.com
 +.zhhfedu.com
-+.zhhlaw.com
 +.zhhlogistics.com
 +.zhhrm.com
 +.zhhs-china.com
@@ -107032,6 +107081,7 @@ xz.pphimalayanrt.com
 +.zhiliaocaibao.com
 +.zhiliaoke.com
 +.zhilidata.com
++.zhiling.pw
 +.zhilingshidai.com
 +.zhilingshop.com
 +.zhilitraffic.com
@@ -109543,6 +109593,7 @@ xz.pphimalayanrt.com
 +.zuiyou.tv
 +.zuiyouxi.com
 +.zuizhifu.com
++.zuizhinan.com
 +.zuji360.com
 +.zujiant.com
 +.zujingpai.com
@@ -109921,6 +109972,7 @@ xz.pphimalayanrt.com
 +.zyou100.com
 +.zyoulun.com
 +.zypharm.com
++.zypiaojia.com
 +.zyplayer.com
 +.zyq.today
 +.zyq366.com
@@ -109968,7 +110020,6 @@ xz.pphimalayanrt.com
 +.zyyimin.com
 +.zyykj168.com
 +.zyylee.com
-+.zyyun.xyz
 +.ctldl.windowsupdate.com
 +.turnitin.org.in
 +.1888.com.mo

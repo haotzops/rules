@@ -3,7 +3,7 @@ payload:
     - opencourse.pku.edu.cn
     - study.163.com
     - +.liulishuo.com
-    - +.icourse163.org
+    - +.fenbi.com
     - +.yushiyan.net
     - +.xuetangx.com
     - +.smartedu.cn
@@ -15,23 +15,23 @@ payload:
     - +.chesicc.net
     - +.chsi.cn
     - +.llscdn.com
-    - +.rainclassroom.com
-    - +.fenbilantian.com
-    - +.fenbilantian.cn
-    - +.fenbike.com
-    - +.fenbike.cn
-    - +.fenbi.com
-    - +.fbstatic.cn
-    - +.yuantiku.com
-    - +.yuansouti.com
+    - +.zhongkao.com
+    - +.youjiao.com
+    - +.xueersi.com
+    - +.xesimg.com
+    - +.tal.com
+    - +.speiyou.com
+    - +.gaokao.com
+    - +.eduuu.com
+    - +.eduu.com
     - +.gfbzb.cn
     - +.gfbzb.com
-    - +.yuanfudao.com
-    - +.ybccode.com
+    - +.aoshu.com
+    - +.100tal.com
     - +.gfbzb.net
     - +.ncss.cn
-    - +.xiaoyuankousuan.com
-    - +.banmaaike.com
+    - +.shanbay.com
+    - +.baydn.com
     - +.koopass.com
     - +.qgzb.net
     - +.koolearn.com
@@ -102,7 +102,7 @@ payload:
     - +.ketangpai.com
     - +.zggx100.com
     - +.yudou.cn
-    - +.yuketang.cn
+    - +.zuowen.com
     - +.llsserver.com
     - +.magedu.com
     - +.maimemo.com
@@ -142,41 +142,41 @@ payload:
     - +.qianxuecloud.com
     - +.qianxueyunke.com
     - +.zhixingyunke.com
-    - +.17zuoye.cn
-    - +.17zuoye.com
-    - +.17zuoye.net
-    - +.hugecore.net
-    - +.shareintelli.com
-    - +.mojidict.com
-    - +.schoopia.com
-    - +.tongxuepie.com
-    - +.baydn.com
-    - +.shanbay.com
-    - +.100tal.com
-    - +.aoshu.com
-    - +.eduu.com
-    - +.eduuu.com
-    - +.gaokao.com
-    - +.speiyou.com
-    - +.tal.com
-    - +.xesimg.com
-    - +.xueersi.com
-    - +.youjiao.com
-    - +.zhongkao.com
-    - +.zuowen.com
     - +.zuoyebang.cc
     - +.zuoyebang.com
     - +.zybang.com
     - +.kuaiduizuoye.com
+    - +.rainclassroom.com
+    - +.yuketang.cn
     - +.chinesemooc.org
     - +.cnmooc.org
-    - +.llsapp.com
+    - +.icourse163.org
     - +.icourses.cn
     - +.mooc.cn
     - +.openlearning.com
     - +.pmphmooc.com
-    - +.applysquare.net
+    - +.mojidict.com
+    - +.17zuoye.cn
+    - +.17zuoye.com
+    - +.17zuoye.net
     - +.applysquare.com
+    - +.applysquare.net
+    - +.schoopia.com
+    - +.tongxuepie.com
+    - +.banmaaike.com
+    - +.xiaoyuankousuan.com
+    - +.ybccode.com
+    - +.yuanfudao.com
+    - +.yuansouti.com
+    - +.yuantiku.com
+    - +.fbstatic.cn
+    - +.llsapp.com
+    - +.fenbike.cn
+    - +.fenbike.com
+    - +.fenbilantian.cn
+    - +.fenbilantian.com
+    - +.hugecore.net
+    - +.shareintelli.com
     - +.peeavp.com.cn
     - +.qgzb.gov.cn
     - +.modex.com.cn
