@@ -67,9 +67,9 @@ payload:
     - DOMAIN-SUFFIX,yandex.net
     - DOMAIN-SUFFIX,ydb.tech
     - DOMAIN-SUFFIX,yccdn.ru
+    - DOMAIN-SUFFIX,yb-payment.ru
     - DOMAIN-SUFFIX,yastatic.net
     - DOMAIN-SUFFIX,yastatic-net.ru
-    - DOMAIN-SUFFIX,yastat.net
     - DOMAIN-SUFFIX,yandex.org
     - DOMAIN-SUFFIX,yandex.pl
     - DOMAIN-SUFFIX,yandex.pro
@@ -91,19 +91,19 @@ payload:
     - DOMAIN-SUFFIX,yandexgo.com
     - DOMAIN-SUFFIX,yandexlyceum.ru
     - DOMAIN-SUFFIX,yandexwebcache.net
-    - DOMAIN-SUFFIX,yandexwebcache.org
     - DOMAIN-SUFFIX,yango-b2b.com
     - DOMAIN-SUFFIX,yango-team.com
     - DOMAIN-SUFFIX,yango-tech.com
     - DOMAIN-SUFFIX,yango.africa
     - DOMAIN-SUFFIX,yango.ao
     - DOMAIN-SUFFIX,yango.bh
-    - DOMAIN-SUFFIX,yangofellowship.com
+    - DOMAIN-SUFFIX,yastat.net
     - DOMAIN-SUFFIX,yango.com
     - DOMAIN-SUFFIX,yango.fi
     - DOMAIN-SUFFIX,yango.qa
     - DOMAIN-SUFFIX,yango.taxi
     - DOMAIN-SUFFIX,yango.tech
+    - DOMAIN-SUFFIX,yangofellowship.com
     - DOMAIN-SUFFIX,yango.co.il
     - DOMAIN-SUFFIX,yandex.net.ru
     - DOMAIN-SUFFIX,yandex.com.ua

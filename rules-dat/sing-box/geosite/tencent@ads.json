@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "tencentads.com",
         "ad.browser.qq.com",
         "ad.qq.com",
         "ad.qun.qq.com",

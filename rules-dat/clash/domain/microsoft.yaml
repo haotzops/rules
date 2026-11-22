@@ -6,6 +6,12 @@ payload:
     - statics-marketingsites-eas-ms-com.akamaized.net
     - statics-marketingsites-eus-ms-com.akamaized.net
     - statics-marketingsites-wcus-ms-com.akamaized.net
+    - crl.microsoft.com
+    - mscrl.microsoft.com
+    - ocsp.microsoft.com
+    - oneocsp.microsoft.com
+    - www.microsoft.com
+    - prodforza.blob.core.windows.net
     - azure.microsoft.com
     - azuremarketplace.microsoft.com
     - location.microsoft.com
@@ -42,35 +48,32 @@ payload:
     - copilotprodattachments.blob.core.windows.net
     - az764295.vo.msecnd.net
     - bingsettingssearch.trafficmanager.net
+    - builds.dotnet.microsoft.com
     - default.exp-tas.com
     - developer.microsoft.com
+    - dotnetcli.trafficmanager.net
     - dtlgalleryint.cloudapp.net
     - packages.microsoft.com
     - poshtestgallery.cloudapp.net
     - psg-int-centralus.cloudapp.net
     - psg-int-eastus.cloudapp.net
     - rink.hockeyapp.net
+    - sundry-star-net-geo.trafficmanager.net
     - vscode-sync-insiders.trafficmanager.net
     - vscode-sync.trafficmanager.net
     - vscode.blob.core.windows.net
     - vscode.search.windows.net
     - vsmarketplacebadge.apphb.com
-    - crl.microsoft.com
-    - mscrl.microsoft.com
-    - ocsp.microsoft.com
-    - oneocsp.microsoft.com
-    - www.microsoft.com
-    - prodforza.blob.core.windows.net
-    - +.azure
+    - +.xbox
     - +.hotmail
     - +.office
     - +.skype
     - +.windows
-    - +.xbox
-    - +.microsoft
     - +.bing
-    - +.npmjs.org
-    - +.github.io
+    - +.microsoft
+    - +.azure
+    - +.serverlesslibrary.net
+    - +.azuresmartspaces.net
     - +.microsoft.ch
     - +.microsoft.cl
     - +.microsoft.com
@@ -162,7 +165,7 @@ payload:
     - +.l-msedge.net
     - +.latampartneruniversity.com
     - +.live.com
-    - +.mojang.com
+    - +.xamarin.com
     - +.live.eu
     - +.live.net
     - +.livingyourambition.com
@@ -199,7 +202,7 @@ payload:
     - +.microsoftready.com
     - +.microsoftsiteselection.com
     - +.microsoftstore.com
-    - +.minecraftshop.com
+    - +.vscodeedu.com
     - +.microsoftstream.com
     - +.microsoftteams.com
     - +.microsofttradein.com
@@ -303,15 +306,84 @@ payload:
     - +.windowsupdate.com
     - +.winhec.com
     - +.winhec.net
-    - +.azure-mobile.net
-    - +.minecraftservices.com
-    - +.minecraft.net
-    - +.microsoft.ca
-    - +.aadrm.com
-    - +.azure-api.net
-    - +.thegithubshop.com
+    - +.microsoftnewsforkids.com
+    - +.vscodeedu.app
+    - +.vscode.dev
+    - +.msocsp.com
+    - +.microsoftnews.cc
+    - +.microsoftnews.com
+    - +.microsoftiotcentral.com
     - +.microsoft.cat
     - +.yammer.com
+    - +.microsoftnewsforkids.net
+    - +.microsoftnewsforkids.org
+    - +.microsoftnewskids.com
+    - +.microsoftnewskids.net
+    - +.microsoftnewskids.org
+    - +.msn.com
+    - +.msnewskids.com
+    - +.msnewskids.net
+    - +.msnewskids.org
+    - +.msnkids.com
+    - +.microsoftstart.com
+    - +.start.com
+    - +.1drv.com
+    - +.1drv.ms
+    - +.livefilestore.com
+    - +.onedrive.co
+    - +.onedrive.com
+    - +.onedrive.eu
+    - +.onedrive.net
+    - +.onedrive.org
+    - +.vscode-webview.net
+    - +.vscode-unpkg.net
+    - +.vscode-cdn.net
+    - +.microsoft.ca
+    - +.gamepass.com
+    - +.orithegame.com
+    - +.renovacionxboxlive.com
+    - +.tellmewhygame.com
+    - +.xbox.co
+    - +.xbox.com
+    - +.xbox.eu
+    - +.xbox.org
+    - +.xbox360.co
+    - +.xbox360.com
+    - +.xbox360.eu
+    - +.xbox360.org
+    - +.xboxab.com
+    - +.xboxgamepass.com
+    - +.xboxgamestudios.com
+    - +.xboxlive.com
+    - +.xboxone.co
+    - +.xboxone.com
+    - +.xboxone.eu
+    - +.xboxplayanywhere.com
+    - +.xboxservices.com
+    - +.xboxstudios.com
+    - +.xbx.lv
+    - +.beth.games
+    - +.bethesda.net
+    - +.bethesdagamestudios.com
+    - +.bethsoft.com
+    - +.doom.com
+    - +.elderscrolls.com
+    - +.forza.net
+    - +.forzamotorsport.net
+    - +.forzaracingchampionship.com
+    - +.forzarc.com
+    - +.callersbane.com
+    - +.minecraft-services.net
+    - +.minecraft.net
+    - +.minecraftservices.com
+    - +.minecraftshop.com
+    - +.mojang.com
+    - +.microsoft.by
+    - +.aadrm.com
+    - +.azure-api.net
+    - +.azure-devices-int.net
+    - +.azure-devices.net
+    - +.azure-mobile.net
     - +.azure-sphere.com
     - +.azure-test.net
     - +.azure.com
@@ -340,7 +412,7 @@ payload:
     - +.azureplanetscale.info
     - +.azureplanetscale.net
     - +.azureserviceprofiler.com
-    - +.azuresmartspaces.net
+    - +.microsoftnews.org
     - +.azurestackvalidation.com
     - +.azurestaticapps.net
     - +.azurewebsites.net
@@ -354,11 +426,11 @@ payload:
     - +.microsoftazuread-sso.com
     - +.microsoftazuresponsorships.com
     - +.microsofteca.com
-    - +.microsoftiotcentral.com
+    - +.microsoftnews.net
     - +.msn.net
     - +.playfab.com
     - +.playfabapi.com
-    - +.serverlesslibrary.net
+    - +.microsoft.be
     - +.trafficmanager.net
     - +.tryfunctions.com
     - +.windowsazure.com
@@ -366,7 +438,7 @@ payload:
     - +.azure-dns.info
     - +.azure-dns.net
     - +.azure-dns.org
-    - +.microsoft.by
+    - +.microsoft.az
     - +.flipwithsurface.com
     - +.microsoftpartnersolutions.com
     - +.bing123.com
@@ -395,8 +467,8 @@ payload:
     - +.sprinklesapp.com
     - +.copilot-stg.com
     - +.copilot.com
-    - +.minecraft-services.net
-    - +.callersbane.com
+    - +.vsassets.io
+    - +.visualstudio.net
     - +.atom.io
     - +.dependabot.com
     - +.gh.io
@@ -409,7 +481,7 @@ payload:
     - +.github.com
     - +.github.community
     - +.github.dev
-    - +.azure-devices.net
+    - +.github.io
     - +.githubapp.com
     - +.githubassets.com
     - +.githubhackathon.com
@@ -423,11 +495,11 @@ payload:
     - +.octocaptcha.com
     - +.opensource.guide
     - +.repo.new
-    - +.azure-devices-int.net
+    - +.thegithubshop.com
     - +.githubcopilot.com
     - +.npm.community
     - +.npmjs.com
-    - +.microsoft.be
+    - +.npmjs.org
     - +.adaptivecards.io
     - +.api-extractor.com
     - +.apisof.net
@@ -472,81 +544,12 @@ payload:
     - +.visualstudio.co
     - +.visualstudio.com
     - +.visualstudio.eu
-    - +.visualstudio.net
-    - +.vsassets.io
-    - +.vscode-cdn.net
-    - +.vscode-unpkg.net
-    - +.vscode-webview.net
-    - +.vscode.dev
-    - +.vscodeedu.app
-    - +.vscodeedu.com
-    - +.xamarin.com
-    - +.forzarc.com
-    - +.msocsp.com
-    - +.microsoftnews.cc
-    - +.microsoftnews.com
-    - +.microsoftnews.net
-    - +.microsoftnews.org
-    - +.microsoftnewsforkids.com
-    - +.microsoftnewsforkids.net
-    - +.microsoftnewsforkids.org
-    - +.microsoftnewskids.com
-    - +.microsoftnewskids.net
-    - +.microsoftnewskids.org
-    - +.msn.com
-    - +.msnewskids.com
-    - +.msnewskids.net
-    - +.msnewskids.org
-    - +.msnkids.com
-    - +.microsoftstart.com
-    - +.start.com
-    - +.1drv.com
-    - +.1drv.ms
-    - +.livefilestore.com
-    - +.onedrive.co
-    - +.onedrive.com
-    - +.onedrive.eu
-    - +.onedrive.net
-    - +.onedrive.org
-    - +.forzaracingchampionship.com
-    - +.forzamotorsport.net
-    - +.forza.net
-    - +.microsoft.az
-    - +.gamepass.com
-    - +.orithegame.com
-    - +.renovacionxboxlive.com
-    - +.tellmewhygame.com
-    - +.xbox.co
-    - +.xbox.com
-    - +.xbox.eu
-    - +.xbox.org
-    - +.xbox360.co
-    - +.xbox360.com
-    - +.xbox360.eu
-    - +.xbox360.org
-    - +.xboxab.com
-    - +.xboxgamepass.com
-    - +.xboxgamestudios.com
-    - +.xboxlive.com
-    - +.xboxone.co
-    - +.xboxone.com
-    - +.xboxone.eu
-    - +.xboxplayanywhere.com
-    - +.xboxservices.com
-    - +.xboxstudios.com
-    - +.xbx.lv
-    - +.beth.games
-    - +.bethesda.net
-    - +.bethesdagamestudios.com
-    - +.bethsoft.com
-    - +.doom.com
-    - +.elderscrolls.com
     - +.onedrive.co.uk
-    - +.visualstudio.co.uk
     - +.skypedata.akadns.net
     - +.skype-edf.akadns.net
     - +.microsoftstore.com.hk
     - +.live.com.au
+    - +.visualstudio.co.uk
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
@@ -638,9 +641,13 @@ payload:
     - surface.downloads.prss.microsoft.com
     - vlportal.download.prss.microsoft.com
     - volic.download.prss.microsoft.com
-    - vscode.download.prss.microsoft.com
     - vz.download.prss.microsoft.com
     - windbg.download.prss.microsoft.com
+    - +.microsoftnews.cn
+    - +.msn.cn
+    - +.browser.events.data.msn.cn
+    - +.browser.events.data.msn.com
+    - +.xboxlive.cn
     - +.21vbc.com
     - +.21vbluecloud.com
     - +.21vbluecloud.net
@@ -752,8 +759,4 @@ payload:
     - dc.services.visualstudio.com
     - download.visualstudio.microsoft.com
     - rt.services.visualstudio.com
-    - +.microsoftnews.cn
-    - +.msn.cn
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com
-    - +.xboxlive.cn
+    - vscode.download.prss.microsoft.com

@@ -6,6 +6,15 @@ payload:
     - sentry.sberauto.com
     - tracing-http.megamarket.tech
     - +.clickstream.sberbank.ru
+    - sentry.ozon.ru
+    - analytics-stage.wildberries.ru
+    - analytics.wildberries.ru
+    - marketplace-sentry.wb.ru
+    - sentry.wb.ru
+    - web-analytics.wildberries.ru
+    - stats.avito.ru
+    - sentry.iptv.rt.ru
+    - sentry.x5.ru
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -36,17 +45,8 @@ payload:
     - stats.dev.telega.info
     - stats.rustore.ru
     - stats.telega.info
-    - stats.vk-portal.net
     - +.log.dzen.ru
-    - +.clickstream.sberbank.ru
-    - sentry.x5.ru
+    - stats.vk-portal.net
     - sentry.mindbox.ru
     - sentry.popmechanic.ru
-    - sentry.ozon.ru
-    - analytics-stage.wildberries.ru
-    - analytics.wildberries.ru
-    - marketplace-sentry.wb.ru
-    - sentry.wb.ru
-    - web-analytics.wildberries.ru
-    - stats.avito.ru
-    - sentry.iptv.rt.ru
+    - +.clickstream.sberbank.ru

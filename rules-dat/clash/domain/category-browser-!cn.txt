@@ -6,7 +6,7 @@ mozilla.map.fastly.net
 +.basilisk-browser.org
 +.brave.com
 +.bromite.org
-+.firefoxusercontent.com
++.librewolf.net
 +.cromite.org
 +.decentr.net
 +.dothq.org
@@ -23,8 +23,6 @@ mozilla.map.fastly.net
 +.vivaldi.com
 +.waterfox.net
 +.zen-browser.app
-+.librewolf.dev
-+.librewolf.net
 +.torproject.org
 +.ceno.app
 +.censorship.no
@@ -34,4 +32,6 @@ mozilla.map.fastly.net
 +.firefox.com
 +.firefox.hu
 +.firefoxtweetmachine.com
++.firefoxusercontent.com
++.librewolf.dev
 +.browser.kagi.com

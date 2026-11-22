@@ -81,9 +81,11 @@ payload:
     - surface.downloads.prss.microsoft.com
     - vlportal.download.prss.microsoft.com
     - volic.download.prss.microsoft.com
-    - vscode.download.prss.microsoft.com
     - vz.download.prss.microsoft.com
     - windbg.download.prss.microsoft.com
+    - +.microsoftnews.cn
+    - +.msn.cn
+    - +.xboxlive.cn
     - +.21vbc.com
     - +.21vbluecloud.com
     - +.21vbluecloud.net
@@ -185,6 +187,4 @@ payload:
     - +.microsoftreactor.com.cn
     - +.reactorms.com.cn
     - download.visualstudio.microsoft.com
-    - +.microsoftnews.cn
-    - +.msn.cn
-    - +.xboxlive.cn
+    - vscode.download.prss.microsoft.com
