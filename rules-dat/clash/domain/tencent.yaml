@@ -1,5 +1,5 @@
 payload:
-    - +.txtyxg.com
+    - +.tencentyun.com
     - +.fyeds5.com
     - +.acimg.cn
     - +.apcdns.net
@@ -15,19 +15,19 @@ payload:
     - +.qpic.cn
     - +.qq.com
     - +.qq.wang
-    - +.yuewen.com
-    - +.xxsypro.com
-    - +.xxsy.net
+    - +.kugouyouth.com
+    - +.kugouvoice.com
+    - +.kugoustore.com
     - +.qqmail.com
     - +.qzone.com
-    - +.xs8.cn
-    - +.xs.cn
+    - +.kugousenior.com
+    - +.kugouringtone.com
     - +.servicewechat.com
     - +.tencent.cn
     - +.tencent.com
-    - +.tingbook.com
+    - +.kugouliveshow.com
     - +.tencent.net
-    - +.rongshuxia.com
+    - +.kugoukid.com
     - +.tencentmiying.com
     - +.tengmed.com
     - +.tenpay.com
@@ -56,7 +56,7 @@ payload:
     - +.fyeds1.com
     - +.fyeds3.com
     - +.fyeds4.com
-    - +.txyscdn.com
+    - +.tendbcluster.com
     - +.fyeds6.com
     - +.fyeds7.com
     - +.fyeds8.com
@@ -74,15 +74,36 @@ payload:
     - +.fymallqa7.com
     - +.fymallqa9.com
     - +.tdnsdl1.cn
-    - +.readnovel.com
+    - +.kugouipv6.com
     - +.tdnsdl2.cn
-    - +.qidian.com
+    - +.kugouaudio.com
     - +.tdnsdl3.cn
-    - +.qdmm.com
+    - +.kugou.net
     - +.tdnsdl4.cn
-    - +.hongxiu.com
+    - +.kugou.com
     - +.tdnsdl5.cn
+    - +.kglink.cn
+    - +.aireads.cn
+    - +.chatdrama.cn
+    - +.chatdrama.net
+    - +.chatqidian.cn
+    - +.chatqidian.net
+    - +.chattext.cn
+    - +.chatwrite.net
+    - +.chatxiaoxiang.com
+    - +.chatyuewen.cn
     - +.dishu3.com
+    - +.hongxiu.com
+    - +.qdmm.com
+    - +.qidian.com
+    - +.readnovel.com
+    - +.rongshuxia.com
+    - +.tingbook.com
+    - +.xs.cn
+    - +.xs8.cn
+    - +.xxsy.net
+    - +.xxsypro.com
+    - +.yuewen.com
     - +.tencentclb.com
     - +.tcdnvodbak.com
     - +.aitransfy.com
@@ -258,9 +279,9 @@ payload:
     - +.tencenttid.com
     - +.tencentwemeet.club
     - +.tencentwepark.com
-    - +.tencentyun.com
-    - +.tendbcluster.com
-    - +.tendis.net
+    - +.fymallqa2.com
+    - +.xn--r70as2s.xn--fiqs8s
+    - +.yxdmgame.com
     - +.dnspod.mobi
     - +.testmeet.cn
     - +.testwaf.com
@@ -279,9 +300,9 @@ payload:
     - +.txbyod.com
     - +.txidc.wang
     - +.txlivecdn.com
-    - +.fymallqa2.com
-    - +.xn--r70as2s.xn--fiqs8s
-    - +.mahjongcup.com
+    - +.txtyxg.com
+    - +.txyscdn.com
+    - +.txyscdn.net
     - +.uncnn.cn
     - +.vcloudstc.com
     - +.vcloudstc.net
@@ -353,30 +374,30 @@ payload:
     - +.m9.run
     - +.m1.run
     - +.m6.run
-    - +.chatyuewen.cn
-    - +.chatxiaoxiang.com
-    - +.chatwrite.net
-    - +.chattext.cn
-    - +.chatqidian.net
-    - +.chatqidian.cn
-    - +.chatdrama.net
-    - +.chatdrama.cn
-    - +.aireads.cn
-    - +.koowo.com
-    - +.koowo.cn
-    - +.kugouyouth.com
-    - +.kugouvoice.com
-    - +.kugoustore.com
-    - +.kugousenior.com
-    - +.kugouringtone.com
-    - +.kugouliveshow.com
-    - +.kugoukid.com
-    - +.kugouipv6.com
-    - +.kugouaudio.com
-    - +.kugoo.com
     - +.97ting.com
-    - +.ktv.com
+    - +.kgimg.com
     - +.tencentmusic.com
+    - +.fanxingliveshow.com
+    - +.xmcdn.com
+    - +.ximalaya.com
+    - +.ultimatemusic.cn
+    - +.tingmall.com
+    - +.qqmusic.com
+    - +.wting.info
+    - +.mting.info
+    - +.lrts.me
+    - +.koowo.cn
+    - +.koowo.com
+    - +.kuwo.cn
+    - +.kugoo.com
+    - +.ktv.com
+    - +.supercellsupport.cn
+    - +.supercellcommunity.cn
+    - +.scsentry.cn
+    - +.scid.cn
+    - +.scescdn.cn
+    - +.sccreators.cn
+    - +.sccreator.cn
     - +.sogoucdndl.com
     - +.sogouimecdn.com
     - +.ggowan.com
@@ -407,8 +428,8 @@ payload:
     - +.xinyan.cn
     - +.yeyousg.com
     - +.yidianliulan.cn
-    - +.kglink.cn
-    - +.kgimg.com
+    - +.labycore.cn
+    - +.haydaypop.cn
     - +.openmidas.com
     - +.qq.design
     - +.qqgamedesign.com
@@ -423,7 +444,7 @@ payload:
     - +.cnb.space
     - +.coding.me
     - +.coding.net
-    - +.yxdmgame.com
+    - +.tendis.net
     - +.nagcloudcs.com
     - +.gameloop.com
     - +.gcloudcs.com
@@ -444,7 +465,7 @@ payload:
     - +.ludoworld.net
     - +.mahjongai.net
     - +.videoxiaoyouxi.com
-    - +.txyscdn.net
+    - +.mahjongcup.com
     - +.mahjongcup.net
     - +.metalrevolution.com
     - +.midasbuy.com
@@ -492,50 +513,26 @@ payload:
     - +.wegameplus.com
     - +.codm.com
     - +.brawlstars.cn
-    - +.haydaypop.cn
-    - +.labycore.cn
-    - +.sccreator.cn
-    - +.sccreators.cn
-    - +.scescdn.cn
-    - +.scid.cn
-    - +.scsentry.cn
-    - +.supercellcommunity.cn
-    - +.supercellsupport.cn
-    - +.fanxingliveshow.com
-    - +.ultimatemusic.cn
-    - +.tingmall.com
-    - +.qqmusic.com
-    - +.wting.info
-    - +.mting.info
-    - +.kugou.com
-    - +.kugou.net
-    - +.xmcdn.com
-    - +.ximalaya.com
-    - +.kuwo.cn
-    - +.lrts.me
-    - +.qcloudcos.com.cn
-    - +.qq.cn.com
-    - +.wegame.com.cn
     - +.werepository.com.cn
-    - +.sogou.com.cn
-    - +.soso.com.cn
     - +.foxmail.com.cn
-    - +.oracle-tencent.com.cn
     - +.gtimg.com.cn
     - +.yufuid.com.cn
+    - +.wegame.com.cn
     - +.tencentcdb.com.cn
+    - +.goto-game.net.cn
     - +.testjrzk.net.cn
     - +.timatrix.com.cn
     - +.tencentcos.com.cn
-    - +.goto-game.net.cn
-    - +.rtx.com.cn
-    - +.qq.com.cn
+    - +.qcloudcos.com.cn
+    - +.sogou.com.cn
+    - +.soso.com.cn
+    - +.oracle-tencent.com.cn
+    - +.tencentclb.com.cn
     - +.oracle-tencent.net.cn
     - +.ectencent.com.cn
     - +.dnsv1.com.cn
     - +.dnspod.com.cn
     - +.jrzk.net.cn
-    - +.tencentclb.com.cn
     - +.tdnsdl5.com.cn
     - +.tdnsdl4.com.cn
     - +.tdnsdl3.com.cn
@@ -543,6 +540,9 @@ payload:
     - +.tdnsdl1.com.cn
     - +.tencent.net.cn
     - +.tencent.com.cn
+    - +.rtx.com.cn
+    - +.qq.com.cn
+    - +.qq.cn.com
     - +.tencent.co.id
     - +.tencent.com.hk
     - +.tencentads.com
@@ -599,6 +599,7 @@ payload:
     - +.trace.qq.com
     - +.ugdtimg.com
     - +.wit.qq.com
+    - +.webnovel.com
     - +.intltencentcos.com
     - +.ap-hongkong.myqcloud.com
     - +.ap-singapore.myqcloud.com
@@ -681,10 +682,9 @@ payload:
     - +.stat.y.qq.com
     - +.tmead.y.qq.com
     - +.tmeadcomm.y.qq.com
-    - +.ads.service.kugou.com
-    - +.adserviceretry.kglink.cn
-    - +.adserviceretry.kugou.com
     - +.adbehavior.ximalaya.com
     - +.adse.wsa.ximalaya.com
     - +.adse.ximalaya.com
-    - +.webnovel.com
+    - +.ads.service.kugou.com
+    - +.adserviceretry.kglink.cn
+    - +.adserviceretry.kugou.com
