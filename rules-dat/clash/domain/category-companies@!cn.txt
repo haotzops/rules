@@ -12,4 +12,5 @@ mtalk.google.com
 +.alibabacloud.com.my
 +.alibabacloud.com.sg
 +.alibabacloud.com.tw
++.alibabacloudsso.com
 +.alicloud.com

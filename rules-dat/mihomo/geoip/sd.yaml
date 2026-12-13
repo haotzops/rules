@@ -100,7 +100,6 @@ payload:
     - IP-CIDR,153.67.74.0/23
     - IP-CIDR,153.67.76.0/22
     - IP-CIDR,153.67.80.0/23
-    - IP-CIDR,154.30.27.0/26
     - IP-CIDR,154.96.0.0/13
     - IP-CIDR,155.196.0.0/16
     - IP-CIDR,159.26.127.140/30
@@ -207,6 +206,8 @@ payload:
     - IP-CIDR,2a0d:3341:e000::/40
     - IP-CIDR,2a0e:cbc0:105::/48
     - IP-CIDR,2a10:9007:2:18::/64
+    - IP-CIDR,2a13:9500:1e4:1b3::/64
+    - IP-CIDR,2a13:9500:1e4:2ee::/64
     - IP-CIDR,2c0f:1e40::/32
     - IP-CIDR,2c0f:2200::/32
     - IP-CIDR,2c0f:f0e0::/32

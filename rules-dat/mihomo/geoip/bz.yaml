@@ -1,6 +1,7 @@
 payload:
     - IP-CIDR,31.209.106.0/24
     - IP-CIDR,31.220.1.83/32
+    - IP-CIDR,41.180.136.0/24
     - IP-CIDR,44.61.3.12/30
     - IP-CIDR,45.70.228.0/22
     - IP-CIDR,45.70.240.0/22
@@ -231,7 +232,9 @@ payload:
     - IP-CIDR,2a02:26f7:c040:cfc0::/62
     - IP-CIDR,2a02:26f7:c040:cfc4::/63
     - IP-CIDR,2a02:26f7:c041:4000::/64
-    - IP-CIDR,2a02:26f7:c042::/48
+    - IP-CIDR,2a02:26f7:c042:4000::/64
+    - IP-CIDR,2a02:26f7:c042:cfc0::/62
+    - IP-CIDR,2a02:26f7:c042:cfc4::/63
     - IP-CIDR,2a02:26f7:c043:4000::/64
     - IP-CIDR,2a02:26f7:c048:4000::/64
     - IP-CIDR,2a02:26f7:c048:cfc0::/62
@@ -310,3 +313,4 @@ payload:
     - IP-CIDR,2a0e:ec05:8e00::/40
     - IP-CIDR,2a0e:ec05:8f00::/41
     - IP-CIDR,2a0e:ec05:8f80::/42
+    - IP-CIDR,2a13:9500:1e4:459::/64

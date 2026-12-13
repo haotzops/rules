@@ -5,13 +5,13 @@ payload:
     - throneproj.github.io
     - trojan-gfw.github.io
     - xtls.github.io
-    - +.whonix.org
+    - +.wikileaks.org
     - +.censorship.ai
     - +.akasha.world
     - +.amnezia.org
     - +.browserleaks.com
     - +.bypasscensorship.org
-    - +.wikileaks.org
+    - +.wireguard.com
     - +.clashmi.app
     - +.clashparty.org
     - +.clashverge.dev
@@ -23,7 +23,7 @@ payload:
     - +.flclashx.app
     - +.flowvy.io
     - +.freenetproject.org
-    - +.wireguard.com
+    - +.wiresock.net
     - +.geti2p.net
     - +.getoutline.org
     - +.gfw.report
@@ -60,21 +60,26 @@ payload:
     - +.tribler.org
     - +.tunsafe.com
     - +.turkeyblocks.org
-    - +.epicbrowser.com
     - +.uproxy.org
     - +.vpnrouter.homes
-    - +.2dust.link
-    - +.wgtunnel.com
     - +.vuvuzela.io
+    - +.2dust.link
+    - +.whonix.org
+    - +.wgtunnel.com
     - +.ahmia.fi
     - +.fteproxy.org
-    - +.wiresock.net
     - +.zeronet.io
-    - +.paskoocheh.com
+    - +.ceno.app
+    - +.censorship.no
+    - +.epicbrowser.com
+    - +.getlantern.org
+    - +.lantern.io
     - +.torproject.org
-    - +.v2ray.com
-    - +.v2ray.cool
-    - +.v2fly.org
+    - +.docs.rw
+    - +.log.rw
+    - +.remna.dev
+    - +.remna.st
+    - +.try.rw
     - +.ipns.co
     - +.jorropo.net
     - +.crustwebsites.net
@@ -88,18 +93,15 @@ payload:
     - +.c4rex.co
     - +.ipfs.io
     - +.ipfs.tech
-    - +.censorship.no
-    - +.ceno.app
-    - +.try.rw
-    - +.remna.st
-    - +.remna.dev
-    - +.log.rw
-    - +.docs.rw
-    - +.vpngate.net
     - +.citizenlab.ca
     - +.citizenlab.org
     - +.applecensorship.com
     - +.freebrowser.org
+    - +.vpngate.net
+    - +.vpngate.jp
+    - +.opengw.net
+    - +.v2fly.org
+    - +.v2ray.cool
     - +.freewechat.com
     - +.freeweibo.com
     - +.freezhihu.org
@@ -112,18 +114,16 @@ payload:
     - +.wikiunblocked.org
     - +.haveibeenpwned.com
     - +.pwnedpasswords.com
-    - +.getlantern.org
-    - +.lantern.io
+    - +.paskoocheh.com
     - +.softether.org
     - +.softether-download.com
-    - +.opengw.net
-    - +.vpngate.jp
-    - +.gateway.pinata.cloud
-    - +.ipfs.anonymize.com
-    - +.ipfs.best-practice.se
+    - +.v2ray.com
     - +.ipfs.eternum.io
     - +.ipfs.lain.la
     - +.ipfs.fleek.co
     - +.ipfs.runfission.com
     - +.twister.net.co
+    - +.ipfs.best-practice.se
+    - +.ipfs.anonymize.com
+    - +.gateway.pinata.cloud
     - +.ipfs.eth.aragon.network

@@ -18,8 +18,20 @@ payload:
     - +.spacebattles.com
     - +.v2ex.co
     - +.v2ex.com
+    - +.2ch.net
+    - +.5ch.io
+    - +.5ch.net
+    - +.fanfiction.net
     - +.5i01.com
     - +.mobile01.com
+    - +.pimg.tw
+    - +.pixanalytics.com
+    - +.pixfs.net
+    - +.pixnet.cc
+    - +.pixnet.net
+    - +.pixnet.pro
+    - +.pixnet.tw
+    - +.pixplug.in
     - +.xda-cdn.com
     - +.xda-developers.com
     - +.xdaforums.com
@@ -31,13 +43,19 @@ payload:
     - +.popo8.com
     - +.parkvv.com
     - +.xwbo.com
-    - +.22112211.xyz
-    - +.deepflood.com
-    - +.nodeget.com
-    - +.nodeimage.com
-    - +.nodequality.com
-    - +.nodeseek.com
-    - +.nodeseek.org
+    - +.ck101.com
+    - +.ckcdn.com
+    - +.ckck.fun
+    - +.dcard.cc
+    - +.dcard.io
+    - +.dcard.link
+    - +.dcard.tw
+    - +.habr.com
+    - +.habrastorage.org
+    - +.lih.kg
+    - +.lihkg.com
+    - +.linux.do
+    - +.ldstatic.com
     - +.ptt.cc
     - +.ptt2.cc
     - +.ptt3.cc
@@ -46,22 +64,31 @@ payload:
     - +.quoracdn.net
     - +.poe.com
     - +.poecdn.net
-    - +.4cdn.org
-    - +.4chan.org
-    - +.4channel.org
+    - +.maintracker.org
+    - +.rutracker.cc
+    - +.rutracker.cr
+    - +.rutracker.me
+    - +.rutracker.net
+    - +.rutracker.nl
+    - +.rutracker.org
+    - +.rutracker.wiki
+    - +.rutrk.org
     - +.broadbandreports.com
     - +.dslr.net
     - +.dslreports.com
-    - +.linux.do
-    - +.ldstatic.com
-    - +.pimg.tw
-    - +.pixanalytics.com
-    - +.pixfs.net
-    - +.pixnet.cc
-    - +.pixnet.net
-    - +.pixnet.pro
-    - +.pixnet.tw
-    - +.pixplug.in
+    - +.dzen.ru
+    - +.dzeninfra.ru
+    - +.hkgolden.com
+    - +.hkgolden.media
+    - +.livejournal.com
+    - +.livejournal.net
+    - +.22112211.xyz
+    - +.deepflood.com
+    - +.nodeget.com
+    - +.nodeimage.com
+    - +.nodequality.com
+    - +.nodeseek.com
+    - +.nodeseek.org
     - +.redd.it
     - +.reddit.com
     - +.redditblog.com
@@ -72,42 +99,15 @@ payload:
     - +.redditspace.com
     - +.redditstatic.com
     - +.redditstatus.com
-    - +.maintracker.org
-    - +.rutracker.cc
-    - +.rutracker.cr
-    - +.rutracker.me
-    - +.rutracker.net
-    - +.rutracker.nl
-    - +.rutracker.org
-    - +.rutracker.wiki
-    - +.rutrk.org
     - +.soyjak.party
     - +.soyjak.st
-    - +.lih.kg
-    - +.lihkg.com
     - +.2ch.hk
     - +.2ch.life
     - +.2ch.org
     - +.2ch.su
-    - +.2ch.net
-    - +.5ch.io
-    - +.5ch.net
-    - +.dcard.cc
-    - +.dcard.io
-    - +.dcard.link
-    - +.dcard.tw
-    - +.dzen.ru
-    - +.dzeninfra.ru
-    - +.fanfiction.net
-    - +.habr.com
-    - +.habrastorage.org
-    - +.hkgolden.com
-    - +.hkgolden.media
-    - +.ck101.com
-    - +.ckcdn.com
-    - +.ckck.fun
-    - +.livejournal.com
-    - +.livejournal.net
+    - +.4cdn.org
+    - +.4chan.org
+    - +.4channel.org
     - +.pixinsight.com.tw
     - +.reddit.app.link
     - +.reddit.map.fastly.net

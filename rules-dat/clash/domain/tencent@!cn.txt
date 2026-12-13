@@ -3,6 +3,7 @@
 +.wetv.vip
 +.wetvinfo.com
 wetv.qq.com
++.htrace.wetvinfo.com
 +.webnovel.com
 +.intltencentcos.com
 +.ap-hongkong.myqcloud.com
