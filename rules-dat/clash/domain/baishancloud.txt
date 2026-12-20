@@ -3,7 +3,7 @@
 +.baishancloud.com
 +.bsclink.cn
 +.qingcdn.com
++.saxyit.com
 +.trpcdn.com
 +.trpcdn.net
 +.yundun.com
-+.saxyit.com

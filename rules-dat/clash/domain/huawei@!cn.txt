@@ -1,7 +1,3 @@
-+.dbankcloud.ru
-+.dt.dbankcloud.ru
-+.huaweicloud-dns.net
-+.huaweicloud-dns.org
 +.ae-ad-1.myhuaweicloud.com
 +.af-east-201.myhuaweicloud.com
 +.af-north-1.myhuaweicloud.com
@@ -21,6 +17,8 @@
 +.as-south-205.myhuaweicloud.com
 +.as-south-207.myhuaweicloud.com
 +.ca-east-201.myhuaweicloud.com
++.dbankcloud.ru
++.dt.dbankcloud.ru
 +.eu-central-201.myhuaweicloud.com
 +.eu-central-202.myhuaweicloud.com
 +.eu-north-201.myhuaweicloud.com
@@ -28,6 +26,8 @@
 +.eu-west-1.myhuaweicloud.com
 +.eu-west-101.myhuaweicloud.com
 +.eu-west-201.myhuaweicloud.com
++.huaweicloud-dns.net
++.huaweicloud-dns.org
 +.la-north-2.myhuaweicloud.com
 +.la-north-205.myhuaweicloud.com
 +.la-south-2.myhuaweicloud.com

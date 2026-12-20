@@ -1,12 +1,16 @@
 payload:
+    - +.benghuai.com
+    - +.bh3.com
+    - +.bhsr.com
     - +.genshinimpact.com
     - +.honkaiimpact3.com
     - +.honkaistarrail.com
     - +.hoyo.link
     - +.hoyolab.com
     - +.hoyoverse.com
-    - +.n0vadesktop.com
-    - +.zenlesszonezero.com
+    - +.juequling.com
+    - +.log-upload-os.hoyoverse.com
+    - +.log-upload.mihoyo.com
     - +.mhystatic.com
     - +.mhyurl.cn
     - +.mihayo.com
@@ -16,11 +20,7 @@ payload:
     - +.mihoyogift.com
     - +.mihoyomall.com
     - +.miyoushe.com
-    - +.benghuai.com
-    - +.bh3.com
-    - +.bhsr.com
+    - +.n0vadesktop.com
     - +.themisweeps.com
     - +.yuanshen.com
-    - +.juequling.com
-    - +.log-upload-os.hoyoverse.com
-    - +.log-upload.mihoyo.com
+    - +.zenlesszonezero.com

@@ -1,3 +1,4 @@
++.betboom.ru
 +.bk6bba-resources.com
 +.bk6bba-resources.ru
 +.fon.bet
@@ -5,9 +6,8 @@
 +.ligadobra.ru
 +.ligastavok-csr.ru
 +.ligastavok.ru
++.mobile-bb.com
 +.sozvezdie-dobra.ru
 +.win-line.ru
 +.winline.ru
 +.winlinebet.ru
-+.betboom.ru
-+.mobile-bb.com

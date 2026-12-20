@@ -1,2 +1,2 @@
-+.cloudflareinsights.com
 +.cloudflareinsights-cn.com
++.cloudflareinsights.com

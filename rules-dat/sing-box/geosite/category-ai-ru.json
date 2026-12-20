@@ -3,19 +3,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "polza.ai",
+        "aiesa.ru",
+        "alice.yandex.net",
+        "alice.yandex.ru",
+        "alicepro.yandex.ru",
         "copymonkey.app",
         "devmachine.ai",
         "gerwin.io",
         "giga.chat",
         "gptunnel.ru",
-        "aiesa.ru",
+        "kvantora.ai",
+        "polza.ai",
         "robotext.io",
         "rugpt.io",
-        "tokenator.top",
-        "alice.yandex.net",
-        "alice.yandex.ru",
-        "alicepro.yandex.ru"
+        "tokenator.top"
       ]
     }
   ]

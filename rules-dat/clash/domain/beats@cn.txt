@@ -2,6 +2,6 @@
 +.beats1.com.cn
 +.beats2.com.cn
 +.beats4.cn
-+.beatsbydre.com
 +.beatsbydre.com.cn
++.beatsbydre.com
 +.beatsep.cn
